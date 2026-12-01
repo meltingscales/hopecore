@@ -191,11 +191,6 @@ Each prediction has exactly one status:
 
 **Adding predictions:** you may add new predictions sparked by the news (`origin: "agent"`). Each must be specific and checkable, with a domain, target year, and `kind`. Never edit the wording of an existing prediction. Add a revised one instead.
 
-**Queued for the next run:** add these to the ledger (`origin: "agent"`, `domain: "ai"`, `status: "pending"` unless evidence already supports another status), then delete this list from the spec.
-- 2028 (`deployment`): A frontier lab releases a production model trained with a concept-level objective (for example, Next-Concept Modeling) instead of only next-token prediction
-- 2029 (`capability`): A top-10 model on a major independent leaderboard is mainly non-transformer (for example, a state-space or hybrid architecture)
-- 2030 (`impact`): A Kolmogorov–Arnold Network model is central to a peer-reviewed scientific discovery
-
 Research on alternative architectures is mostly preprints. Treat arXiv results as `secondary` evidence, and never confirm on benchmark claims from the authors alone.
 
 **Scorecard math** (shown on the dashboard): among predictions whose target year has arrived, the hit rate = (confirmed + early) / (confirmed + early + missed). Also show counts per status per domain.

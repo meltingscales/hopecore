@@ -133,68 +133,69 @@ section,header.hero,footer{min-width:0;max-width:100%}
  "meta": {
   "version": 1,
   "created": "2026-11-14",
-  "last_run": "2026-11-14",
-  "run_count": 1,
-  "summary": "AI is now measurably speeding up its own development (METR: about 1.9x at one lab), robotaxis are beating human injury-crash rates in independent data, and the first psilocybin drug application is complete, but memory shortages, grid queues and a weak entry-level job market are real headwinds.",
+  "last_run": "2026-12-01",
+  "run_count": 2,
+  "summary": "METR's new long-task suite puts frontier AI at about 40-hour tasks, base editing and in vivo CRISPR are nearing their first approvals, and co-packaged optics reached production clusters, but memory prices won't fall before 2028, Waymo was pushed off freeways, and no AI therapy app is near FDA clearance.",
   "summary_source_ids": [
-   "src-metr-anth",
-   "src-iihs-claims",
-   "src-compass-pr",
-   "src-trendforce-q1",
-   "src-carbondirect",
-   "src-stanford-canaries"
+   "src-metr-q4-2026",
+   "src-biopharmadive-risto-cel",
+   "src-hcplive-lonvoz",
+   "src-gcn-lambda-cpo",
+   "src-trendforce-4q26",
+   "src-waymo-freeway-tc",
+   "src-bloomberglaw-state-ai-therapy"
   ]
  },
  "domains": [
   {
    "id": "ai",
    "name": "AI capabilities & self-improvement",
-   "read": "Real: independent evaluators now see AI accelerating AI research. METR's high-access review put one lab's capability trend at about 1.9x its old pace, mostly from researchers using AI tools rather than AI working alone. Hype: the measuring sticks are breaking. METR's own time-horizon suite is unreliable above about 16 hours and several benchmarks are saturated, so headline numbers are increasingly lower bounds or company-redacted. Watch: whether METR or Epoch publish a successor long-task measure, and whether a second lab gets an independent R&D-speedup assessment."
+   "read": "Real: METR now has a successor long-task measure (TH2). Frontier 50% horizons are about 40 hours and still doubling roughly every 3.6 months. Anthropic's 1.9x R&D acceleration remains the only independent lab assessment. OpenAI's own numbers (1.7x experiment velocity, 2-4h internal tasks now solved autonomously about half the time) point the same way but are self-reported. Hype: confidence intervals on the new horizons span orders of magnitude, task lengths are now researcher estimates because models beat the human baseliners, and claims of autonomous discovery (such as Claude's black-hole results) are unreviewed company reports. Week-long tasks still succeed only about 13-17% of the time in lab data. Watch: a second independent R&D-speedup audit (OpenAI or Google DeepMind), whether the 4-10x faster drop in pretraining loss shows up in benchmarks, and the 200h TH2 ceiling, which naive extrapolation reaches around mid-2027."
   },
   {
    "id": "computing",
    "name": "Computing & hardware",
-   "read": "Real: gigawatt-scale AI campuses are being built in about two years, and quantum error correction keeps improving (Quantinuum reports record-low logical error rates, still in preprint). Hype: 'first 1 GW data center' claims conflict and most rest on company timelines rather than measured load. The bad news is concrete: DRAM contract prices roughly doubled in Q1 2026, PC makers are raising prices again, and analysts see no relief before late 2027. Watch: TrendForce's Q1 2027 contract prices and new fab capacity dates."
+   "read": "Real: Epoch AI now estimates two AI campuses above 1 GW of operating IT power (Colossus 2 ~1.25 GW, New Carlisle ~1.04 GW). Co-packaged optics have moved from demos to a 10,000-GPU production cluster at Lambda, with NVIDIA's CPO switches in full production. Quantinuum cut logical error rates another 10x, to about 5 per million (company-reported). Hype: 'autonomous' chip-design agents from Synopsys, Cadence and Siemens are still in customer pilots. The best agent-designed CPU (Verkor's VerCore) is a tape-out-ready preprint that has not been fabricated, and IBM's '70 logical qubits' is not clearly error-corrected. The bad news is concrete: DRAM contract prices are still rising (+10-15% in Q4, +3-8% forecast for Q1 2027), and TrendForce's base case sees declines only from 2028. HBM is up another 121% in 2027, and PC and GPU prices keep climbing. Watch: Synopsys AgentEngineer general availability, Micron Idaho and SK hynix fab ramps in 2H27, and whether CPO spreads beyond early adopters in Rubin-generation clusters."
   },
   {
    "id": "software",
    "name": "Software & open source",
-   "read": "Real: AI writes a large and growing share of code. Anthropic reports more than 80% of its merged code is written by Claude, and GitHub's Octoverse data (via a secondary summary) shows detectable agents opening more than 40% of pull requests in September 2026. Mixed: broad developer surveys land between about 30% (DX, merged code) and 47% (JetBrains, self-reported), and most developers still don't fully trust AI code. Watch: a credible, platform-wide measurement of AI-authored merged code."
+   "read": "Real: by most measures AI now writes about half or more of new code. Google says 75% of its new code, DX puts merged code at about 50%, Sonar's developers report 65% AI-generated or assisted, and GitHub's own Octoverse confirms detectable agents start over 40% of pull requests. Agents now finish huge test-guided jobs: Bun's 535k-line Zig-to-Rust port took 11 days, and Anthropic/Theorem machine-proved crash-freedom for 123 open-source libraries. Hype: the code-share figures come from executives or surveys with different definitions. Verification is falling behind, with 76% of developers saying they generate AI code faster than they can check it. Agent-led revival of abandoned packages is still small pilots (GitHub Next's 13 repos). Watch: a GitHub-wide measure of AI-authored merged lines, whether AI-generated proofs move from demos into a regulated domain's routine practice, and a greenfield (not port) multi-month project done by agents."
   },
   {
    "id": "robotics",
    "name": "Robotics",
-   "read": "Real: humanoid shipments are growing fast (Counterpoint, via secondary coverage, counted over 22,000 in H1 2026, mostly Chinese vendors), and Figure and Agility have documented paid factory and warehouse work. Hype: shipped is not deployed. Analysts estimate only a few thousand humanoids do repeated paid work, and home robots like 1X NEO are preorders, with teleoperation still part of the pitch. Watch: verified delivery counts for NEO and independent deployment tallies."
+   "read": "Real: humanoid shipments keep surging. IDC counted almost 25,000 in H1 2026 and Counterpoint over 22,000, about 95% from Chinese vendors such as AgiBot and Unitree, and forecasters expect more than 50,000 for the year. Hype: shipped is still not deployed. Tesla's Optimus only began early production in October with external deliveries planned for end of 2027, and 1X's $20,000 NEO had no verified delivery to a paying home as of late November despite a factory opening in April. Watch: the first verified NEO deliveries, an independent count of humanoids doing paid work, and FDA's 2027 follow-up on autonomous surgical robots."
   },
   {
    "id": "cars",
    "name": "Cars & transport",
-   "read": "Real: this is the most mature domain. Waymo runs paid driverless rides in about 14 U.S. cities with roughly 4,000 vehicles, Baidu's Apollo Go reports 26 to 28 cities, and an independent IIHS study found 81% fewer injury crashes per mile than human drivers. Driverless trucks have hauled commercial freight in Texas since May 2025. Mixed: safety gains vary a lot by city (San Francisco 35% lower, Austin not better in a small sample), and Aurora trimmed its fleet early in 2026. Watch: Waymo's 1 million weekly rides goal and BNEF's December battery survey."
+   "read": "Real: paid driverless robotaxis now run in about 21 to 24 cities worldwide. Waymo has 15 U.S. cities and over half a million trips a week, Pony.ai and Baidu run driverless service in Guangzhou, Shenzhen and Beijing, and Baidu and WeRide operate driverless in Dubai and Abu Dhabi. Zoox won the first NHTSA exemption to charge fares in a car with no steering wheel, and Aurora's driverless trucks passed 500,000 commercial miles. Mixed: Waymo was pushed off freeways nationwide in November after construction-zone incidents and filed two recalls; China paused new permits for three months after a mass Apollo Go stall in Wuhan; Aurora's truck ramp slipped to early 2027; Europe still has no paid driverless service. Watch: Waymo's 1 million weekly rides goal (not yet met), a credible 25th driverless city, and BNEF's December battery survey (not yet published on 2026-12-01)."
   },
   {
    "id": "medicine",
    "name": "Medicine & drug discovery",
-   "read": "Real: the first true tests of AI-era drug discovery are here. Takeda's computationally designed zasocitinib has an FDA decision due in Q1 2027, and Insilico's generative-AI drug rentosertib began a 52-week Phase III in September. Personalized mRNA cancer vaccines had their first positive Phase 3 result. Not yet: zero AI-discovered drugs are approved, Phase 2 failure rates look similar to traditional drugs, and 'AI-discovered' has no regulatory definition. Watch: the zasocitinib FDA decision and full INTerpath-001 data."
+   "read": "Real: the first true tests of AI-era drug discovery are here. Takeda's computationally designed zasocitinib has an FDA decision due in Q1 2027, and Insilico's generative-AI drug rentosertib is in Phase III. Full Phase 3 data show Moderna and Merck's personalized mRNA melanoma vaccine cut recurrence risk by about 42%, with a filing targeted by year-end. Gene editing is nearing its next approvals: an in vivo CRISPR therapy for hereditary angioedema has an FDA decision due March 10, 2027, and base editing had its first positive pivotal trial. Alzheimer's care got easier rather than better: blood tests and at-home injection starts. Not yet: zero AI-discovered drugs are approved, 'AI-discovered' has no regulatory definition, gene-editing cures still cost about $2 million, prevention trials for Alzheimer's have not read out, and pig-kidney transplants remain small trials. Watch: zasocitinib and lonvo-z decisions (Q1 2027), the intismeran filing, and Beam's risto-cel filing."
   },
   {
    "id": "mental-health",
    "name": "Mental health",
-   "read": "Real: Compass Pathways completed the first-ever new drug application for psilocybin (COMP360, treatment-resistant depression), backed by two Phase 3 trials. Randomized trials of AI therapy chatbots (Therabot, Kai) show modest benefits. Not yet: COMP360 is not approved and still needs FDA acceptance, approval and DEA rescheduling. No generative-AI therapy app has FDA clearance, and the Kai trial's lead author works for the company. Watch: FDA filing acceptance for COMP360. This dashboard is not medical advice."
+   "read": "Real: Compass Pathways completed the first-ever new drug application for psilocybin (COMP360, treatment-resistant depression), backed by two Phase 3 trials and a priority voucher promising a 1-2 month review; Usona reportedly filed for psilocybin in depression too, and MDMA therapy for PTSD was resubmitted. Semaglutide cut heavy drinking in a small Lancet trial, and SAINT accelerated brain stimulation is expanding through Medicare payment. Not yet: COMP360 is not approved, FDA acceptance had not been announced by Dec 1, and psilocybin must still be rescheduled. No generative-AI therapy app has FDA clearance, while eight states now restrict AI therapy chatbots. Wearable mood-episode prediction is still small studies. Watch: an FDA decision on COMP360 (possibly around year-end), FDA acceptance of the MDMA resubmission, and COMP360's PTSD trial. This dashboard is not medical advice."
   },
   {
    "id": "healthcare",
    "name": "Healthcare delivery",
-   "read": "Real: AI scribes spread quickly inside big health systems (about 70% of UCSF physicians; Kaiser offers them to 25,000+ clinicians). A U.S. law now creates a path for Medicare to cover multi-cancer blood tests, and an FDA panel voted 7-2 that Galleri's benefits outweigh its risks. Mixed: time savings from scribes are modest in studies, there is no reliable national adoption figure, and the NHS-Galleri trial missed its primary endpoint. Watch: the FDA's final Galleri decision."
+   "read": "Real: AI scribes are spreading. 29% of U.S. physicians in a large survey used them in January 2026, up from 20% nine months earlier, and about 63% of Epic hospitals have adopted one, though visit-level use is lower. In imaging, Sweden's randomized MASAI trial found AI-supported mammography as safe as double reading while catching more cancers, and a Scottish study found a 10% detection gain. Medicare telehealth is secured through 2027. Mixed: there is no U.S. payment path for AI imaging reads, only 13% of U.S. imaging leaders use AI broadly, the UK has not approved AI for NHS screening, and there is still no final FDA decision on Galleri. Watch: the FDA's Galleri ruling, the EDITH trial, and CMS's next step on paying for AI."
   },
   {
    "id": "energy",
    "name": "Energy",
-   "read": "Real: private fusion hit new records. Helion reports 150 million °C and measurable deuterium-tritium fusion in its Polaris prototype (company-reported), and CFS is installing SPARC's magnets. Battery storage packs keep getting cheaper. Hype: no private fusion machine has shown net energy, and SPARC's first plasma now looks like 2027. The headwind: data center grid connections take 3 to 7+ years in hot markets, and queues keep growing. Watch: SPARC first plasma and ERCOT/PJM queue reforms."
+   "read": "Real: hyperscalers are now paying for new firm power, not just buying existing output. Google and Amazon contracts fund about 1 GW of nuclear uprates at Constellation (online 2028-2032). Helion has state licenses and is building its Orion plant. CFS reaffirmed that SPARC turns on in 2027. Hype: no private fusion machine has shown net energy or electricity, and SPARC's magnet installation reportedly fell behind its summer target. FERC's large-load orders are a start on rules, not faster hookups. The headwind: PJM interconnection now averages about 8 years, the US queue shrank mainly through withdrawals, and Lazard shows US solar and storage costs rising in 2026 on tariffs and sourcing rules. Watch: BNEF's December battery price survey, RTO compliance filings under FERC's large-load orders, and SPARC magnet completion and first plasma in 2027."
   },
   {
    "id": "society",
    "name": "Economy & society",
-   "read": "Real: U.S. productivity grew 3.6% (annualized) in Q3 2026 and about 2.1% a year since late 2019, above the 2007–2019 pace. Measured job effects so far are concentrated among young workers in AI-exposed jobs (a 19% employment gap for ages 22–25 in Stanford's ADP-based study), mostly through slower hiring rather than layoffs. Contested: the BLS can't isolate AI's share of productivity, the Fed studies weigh weak hiring more heavily than AI, and labor's share of income hit a record low. No national AI-linked income-support program exists. Watch: the December productivity revision."
+   "read": "Real: U.S. productivity grew 3.6% (annualized) in Q3 2026 and 2.1% over the year, above the 2007–2019 pace. Measured job effects remain concentrated among young workers in AI-exposed jobs: a 19% employment gap for ages 22–25 (Stanford), and a Cleveland Fed study finding they take longer to find work rather than being laid off. Contested: employers cited AI in about 121,000 announced layoffs this year, but those are stated reasons, and AI-cited cuts fell sharply this fall. The BLS can't isolate AI's share of productivity, and UK figures conflict. Income support is talk, not law: a UK minister floated UBI in January and U.S. bills sit in committee. Watch: the BLS Q3 revision on December 8."
   }
  ],
  "metrics": [
@@ -228,10 +229,18 @@ section,header.hero,footer{min-width:0;max-width:100%}
       "src-metr-th",
       "src-epoch-th"
      ],
-     "note": "Lower bound from the seed brief; METR says measurements above about 16h are unreliable. Not re-verified against a live METR page this run."
+     "note": "Lower bound from the seed brief; METR says measurements above about 16h are unreliable. Not re-verified against a live METR page this run. Update 2026-12-01: METR's TH page confirms 16h is the TH1.1 reliability ceiling, not a measured value."
+    },
+    {
+     "date": "2026-11-20",
+     "value": 40,
+     "source_ids": [
+      "src-metr-q4-2026"
+     ],
+     "note": "GPT-6 Astra on METR's pooled TH1.1+TH2 suites (95% CI 13–2,645h); Opus 5.5 about 39h. Harder new suite, not strictly comparable with earlier points."
     }
    ],
-   "trend_note": "Doubling about every 131 days on the post-2023 fit (METR TH1.1); suite is saturating."
+   "trend_note": "METR's new TH2 suite (Nov 2026) puts the frontier near 40h, doubling about every 110 days, with very wide error bars."
   },
   {
    "id": "ai-rd-speedup",
@@ -268,12 +277,13 @@ section,header.hero,footer{min-width:0;max-width:100%}
      "date": "2026-09",
      "value": 40,
      "source_ids": [
-      "src-octoverse-summary"
+      "src-octoverse-summary",
+      "src-octoverse-2026"
      ],
-     "note": "'More than 40%'; only counts agents GitHub can detect"
+     "note": "'More than 40%'; only counts agents GitHub can detect Confirmed in the primary GitHub post (detectable agents only, so a floor)."
     }
    ],
-   "trend_note": "More than doubled in six months (secondary source)."
+   "trend_note": "More than doubled in six months; GitHub's own Octoverse post confirms 40%+ (a floor)."
   },
   {
    "id": "dram-index",
@@ -306,7 +316,7 @@ section,header.hero,footer{min-width:0;max-width:100%}
      "note": "Q2 2026: TrendForce projected +58–63% QoQ; lower bound used; a forecast, not a settled price"
     }
    ],
-   "trend_note": "Roughly tripled in two quarters; server DRAM still rising +13–18% QoQ in Q3."
+   "trend_note": "Roughly tripled in two quarters. TrendForce (Nov 27) forecasts smaller rises through 2027, leveling in 2H27, declines from 1Q28 (forecasts not plotted)."
   },
   {
    "id": "humanoid-shipments",
@@ -331,7 +341,7 @@ section,header.hero,footer{min-width:0;max-width:100%}
      "note": "H1 2026 only (Counterpoint, via secondary). Productive deployments are estimated far lower, about 3,000–4,000."
     }
    ],
-   "trend_note": "Half a year of 2026 already exceeds all of 2025. Shipped is not deployed."
+   "trend_note": "H1 2026 already exceeds all of 2025. Estimates differ (Smart Analytics 19,100; Counterpoint 22,000; IDC ~25,000). Shipped is not deployed."
   },
   {
    "id": "waymo-cities",
@@ -354,9 +364,18 @@ section,header.hero,footer{min-width:0;max-width:100%}
       "src-waymo-dtc"
      ],
      "note": "After Denver, San Diego and Tampa. Some outlets say 15; conservative figure used."
+    },
+    {
+     "date": "2026-11-17",
+     "value": 15,
+     "source_ids": [
+      "src-waymo-freeway-tc",
+      "src-waymo-nashville"
+     ],
+     "note": "TechCrunch: commercial operations in 15 U.S. cities. The 15th is Nashville (public riders since 2026-04-07), missing from the earlier 14 count. Weekly trips still 'over half a million'; no sign yet of the 1M/week year-end goal."
     }
    ],
-   "trend_note": "Four new cities in six months. Apollo Go separately reports 26–28 cities worldwide."
+   "trend_note": "15 U.S. cities; Nashville (opened April 2026) was missed in the last count. Freeway rides paused after a California DMV order."
   },
   {
    "id": "waymo-fleet",
@@ -475,6 +494,135 @@ section,header.hero,footer{min-width:0;max-width:100%}
     }
    ],
    "trend_note": "Widening. Mostly slower hiring, not layoffs."
+  },
+  {
+   "id": "largest-ai-dc-mw",
+   "domain": "computing",
+   "name": "Largest operating AI data center (IT power)",
+   "unit": "MW",
+   "series": [
+    {
+     "date": "2026-11",
+     "value": 1037,
+     "source_ids": [
+      "src-epoch-largest-dc"
+     ],
+     "note": "Epoch chart as of 2026-11-06: Anthropic-Amazon New Carlisle on top (Colossus 2 ~946 MW then)"
+    },
+    {
+     "date": "2026-12",
+     "value": 1246,
+     "source_ids": [
+      "src-epoch-largest-dc"
+     ],
+     "note": "Colossus 2, Epoch update 2026-12-01; about 1.4x uncertainty either way"
+    }
+   ],
+   "trend_note": "Epoch AI estimates; two sites now above 1 GW, each estimate uncertain by about 1.4x."
+  },
+  {
+   "id": "us-queue-gw",
+   "domain": "energy",
+   "name": "U.S. interconnection queue (generation + storage)",
+   "unit": "GW",
+   "series": [
+    {
+     "date": "2023-12",
+     "value": 2600,
+     "source_ids": [
+      "src-gcn-queue",
+      "src-lbnl-queued-2026"
+     ],
+     "note": "Approximate"
+    },
+    {
+     "date": "2024-12",
+     "value": 2290,
+     "source_ids": [
+      "src-gcn-queue",
+      "src-lbnl-queued-2026"
+     ],
+     "note": "Approximate"
+    },
+    {
+     "date": "2025-12",
+     "value": 2061,
+     "source_ids": [
+      "src-gcn-queue",
+      "src-lbnl-queued-2026"
+     ],
+     "note": "Down 10%, mostly from withdrawals rather than completions; gas up 86% to 253 GW"
+    }
+   ],
+   "trend_note": "Shrinking, but mostly through withdrawals, not completions. PJM connections take about 8 years."
+  },
+  {
+   "id": "physician-ambient-scribe-use",
+   "domain": "healthcare",
+   "name": "U.S. physicians using AI scribes (survey)",
+   "unit": "%",
+   "series": [
+    {
+     "date": "2025-04",
+     "value": 20,
+     "source_ids": [
+      "src-doximity-ai-2026"
+     ],
+     "note": "Share of surveyed U.S. physicians using ambient/voice AI documentation (Doximity, non-probability sample). Unit %."
+    },
+    {
+     "date": "2026-01",
+     "value": 29,
+     "source_ids": [
+      "src-doximity-ai-2026"
+     ],
+     "note": "Doximity wave Nov 2025–Jan 2026, 3,151 physicians. Physician-level, not visit-level."
+    }
+   ],
+   "trend_note": "Up 9 points in about nine months (Doximity, non-probability sample). Physician-level, not visit-level."
+  },
+  {
+   "id": "paid-driverless-cities-worldwide",
+   "domain": "cars",
+   "name": "Cities with paid fully driverless robotaxis (worldwide)",
+   "unit": "cities",
+   "series": [
+    {
+     "date": "2026-11",
+     "value": 21,
+     "source_ids": [
+      "src-waymo-freeway-tc",
+      "src-waymo-nashville",
+      "src-pony-q3-2026",
+      "src-baidu-q3-2026",
+      "src-baidu-beijing-2023",
+      "src-baidu-fares-2022",
+      "src-apollo-dubai-cnevpost",
+      "src-apollo-abudhabi-gasgoo",
+      "src-weride-q3-call"
+     ],
+     "note": "Conservative count (range 21–24); Wuhan excluded because its driverless status after the March 2026 outage is unclear. Distinct cities with paid, fully driverless public robotaxi service (any operator). US 15 (Waymo: Phoenix, SF, LA, Austin, Atlanta, Miami, Dallas, Houston, San Antonio, Orlando, Nashville, Las Vegas, Denver, San Diego, Tampa; Zoox and Tesla add no new cities with clear sourcing). China 5 (Guangzhou, Shenzhen per Pony/Baidu Q3 filings; Beijing, Wuhan, Chongqing per Baidu permits). UAE 2 (Dubai, Abu Dhabi). Possible: Shanghai Pudong (Pony driverless, paid not stated), Tesla Fort Worth (monitor status unclear). Wuhan driverless status after the March 2026 outage is uncertain. Conservative range 21 to 24."
+    }
+   ],
+   "trend_note": "About 21–24 cities across the U.S., China and the UAE; 25 needed by 2027."
+  },
+  {
+   "id": "states-restricting-ai-therapy",
+   "domain": "mental-health",
+   "name": "U.S. states restricting AI therapy chatbots",
+   "unit": "states",
+   "series": [
+    {
+     "date": "2026-08-03",
+     "value": 8,
+     "source_ids": [
+      "src-bloomberglaw-state-ai-therapy",
+      "src-beckers-7-states"
+     ],
+     "note": "US states with laws restricting AI therapy chatbots (IL, NV, UT in 2025; TN, CO, ME, VT, RI in 2026) per Bloomberg Law; Becker's counts 7 (omits UT)."
+    }
+   ],
+   "trend_note": "Five states added restrictions in 2026; no federal clearance path yet."
   }
  ],
  "predictions": [
@@ -526,7 +674,7 @@ section,header.hero,footer{min-width:0;max-width:100%}
    "kind": "capability",
    "origin": "seed",
    "status": "on-track",
-   "confidence": "medium",
+   "confidence": "high",
    "history": [
     {
      "date": "2026-11-14",
@@ -534,6 +682,14 @@ section,header.hero,footer{min-width:0;max-width:100%}
      "reason": "Measured horizons went from about 2.3h (Aug 2025) to ≥16h (late 2026). At a 131-day doubling, 170h arrives around early 2028. Risk: no successor measure exists yet.",
      "source_ids": [
       "src-metr-th"
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "status": "on-track",
+     "reason": "2026-11-20: METR's successor suite TH2 now exists; pooled frontier horizon ~40h, doubling ~110 days, and METR's naive extrapolation reaches its 200h ceiling by July 2027. Main risk is now measurement noise, not absence of a measure. Confidence medium → high.",
+     "source_ids": [
+      "src-metr-q4-2026"
      ]
     }
    ]
@@ -595,6 +751,15 @@ section,header.hero,footer{min-width:0;max-width:100%}
       "src-techwire-2027",
       "src-techspot-idc"
      ]
+    },
+    {
+     "date": "2026-12-01",
+     "status": "slipping",
+     "reason": "TrendForce (2026-11-27) base case: DRAM contract increases narrow through 2027 and level off in 2H27, with declines starting 1Q28; only its bear case sees falls in 4Q27. 1Q27 still forecast +3-8% QoQ. Confidence stays low: the cited base case does not reach the target in time.",
+     "source_ids": [
+      "src-trendforce-2028-risk",
+      "src-kitguru-tf-2028"
+     ]
     }
    ]
   },
@@ -615,6 +780,15 @@ section,header.hero,footer{min-width:0;max-width:100%}
      "source_ids": [
       "src-pcworld-msi",
       "src-techinsider-acer"
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "status": "slipping",
+     "reason": "IDC (2026-06-02): 2026 PC ASPs up ~17%, no relief before end-2027, and prices unlikely to return to 2025 levels; TrendForce (2026-09-30) expects PC DRAM supply to tighten further in 2027. Confidence stays low: the cited base case does not reach the target in time.",
+     "source_ids": [
+      "src-idc-pc-2027",
+      "src-trendforce-4q26"
      ]
     }
    ]
@@ -644,14 +818,24 @@ section,header.hero,footer{min-width:0;max-width:100%}
    "text": "Optical interconnects become standard in frontier AI clusters",
    "kind": "deployment",
    "origin": "seed",
-   "status": "pending",
-   "confidence": "medium",
+   "status": "on-track",
+   "confidence": "low",
    "history": [
     {
      "date": "2026-11-14",
      "status": "pending",
      "reason": "Seeded. Not researched in depth this run.",
      "source_ids": []
+    },
+    {
+     "date": "2026-12-01",
+     "status": "on-track",
+     "reason": "NVIDIA says Spectrum-X Photonics CPO switches are in full production, with Meta, Microsoft, OCI, CoreWeave and Lambda named as adopters. Lambda runs 10k+ GPUs on CPO switches in production (2026-11-16). But TrendForce puts CPO at ~0.5% of AI optics in 2026, and scale-up links stay copper into the Rubin Ultra/Feynman era. Confidence medium → low.",
+     "source_ids": [
+      "src-nvidia-photonics",
+      "src-gcn-lambda-cpo",
+      "src-trendforce-cpo"
+     ]
     }
    ]
   },
@@ -724,7 +908,7 @@ section,header.hero,footer{min-width:0;max-width:100%}
    "kind": "deployment",
    "origin": "seed",
    "status": "on-track",
-   "confidence": "medium",
+   "confidence": "high",
    "history": [
     {
      "date": "2026-11-14",
@@ -734,6 +918,16 @@ section,header.hero,footer{min-width:0;max-width:100%}
       "src-octoverse-summary",
       "src-jetbrains",
       "src-sonar"
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "status": "on-track",
+     "reason": "Primary Octoverse (2026-10-28): agents start 40%+ of GitHub PRs (a floor) and 40-44% of merged PRs in TypeScript/Python/Rust show AI involvement; DX Q2 2026 ~50% merged code AI-authored; Google 75% of new code (Apr 2026). No platform-wide lines-of-code measure yet. Confidence medium → high.",
+     "source_ids": [
+      "src-octoverse-2026",
+      "src-dx-q2-2026",
+      "src-semafor-google75"
      ]
     }
    ]
@@ -781,7 +975,7 @@ section,header.hero,footer{min-width:0;max-width:100%}
    "text": "AI completes a year-long software project end to end with minimal human input (verified)",
    "kind": "capability",
    "origin": "seed",
-   "status": "pending",
+   "status": "on-track",
    "confidence": "medium",
    "history": [
     {
@@ -789,6 +983,15 @@ section,header.hero,footer{min-width:0;max-width:100%}
      "status": "pending",
      "reason": "Seeded",
      "source_ids": []
+    },
+    {
+     "date": "2026-12-01",
+     "status": "on-track",
+     "reason": "May 2026: one engineer plus Claude agents ported Bun (estimated as a year of small-team work) to Rust in 11 days, passing the full test suite. METR (2026-11-20): Opus 5.5 solves 77% of weeks-to-months MirrorCode reimplementations. Both are test-guided ports, not greenfield projects.",
+     "source_ids": [
+      "src-bun-rust",
+      "src-metr-q4-2026"
+     ]
     }
    ]
   },
@@ -1147,7 +1350,7 @@ section,header.hero,footer{min-width:0;max-width:100%}
    "kind": "deployment",
    "origin": "seed",
    "status": "on-track",
-   "confidence": "medium",
+   "confidence": "high",
    "history": [
     {
      "date": "2026-11-14",
@@ -1155,6 +1358,16 @@ section,header.hero,footer{min-width:0;max-width:100%}
      "reason": "INTerpath-001 (intismeran + Keytruda, 1,137 patients, resected melanoma) met its recurrence-free survival primary endpoint at interim analysis in Aug 2026, the first positive Phase 3 for an individualized neoantigen therapy. Full data not yet released.",
      "source_ids": [
       "src-pharmaphorum-intismeran"
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "status": "on-track",
+     "reason": "ESMO Oct 2026: INTerpath-001 RFS HR 0.58 (95% CI 0.45-0.75) in 1,137 patients; Moderna/Merck target an FDA filing by end of 2026, leaving ample time before 2030. OS data still pending. Confidence medium → high.",
+     "source_ids": [
+      "src-ascopost-interpath-esmo",
+      "src-merck-interpath-topline",
+      "src-zacks-intismeran-filing"
      ]
     }
    ]
@@ -1187,14 +1400,24 @@ section,header.hero,footer{min-width:0;max-width:100%}
    "text": "Gene-editing cures approved for several more inherited diseases, with costs falling",
    "kind": "deployment",
    "origin": "seed",
-   "status": "pending",
-   "confidence": "medium",
+   "status": "on-track",
+   "confidence": "low",
    "history": [
     {
      "date": "2026-11-14",
      "status": "pending",
      "reason": "Seeded. Not researched in depth this run.",
      "source_ids": []
+    },
+    {
+     "date": "2026-12-01",
+     "status": "on-track",
+     "reason": "In vivo CRISPR lonvo-z (HAE) under priority review, PDUFA Mar 10, 2027 (Sep 2026); base-edited risto-cel (sickle cell) met pivotal endpoint Nov 10, 2026; FDA drafted a plausible-mechanism path for bespoke editing (Feb 2026). 'Costs falling' half is not happening: Casgevy still $2.2M. Confidence medium → low.",
+     "source_ids": [
+      "src-hcplive-lonvoz",
+      "src-biopharmadive-risto-cel",
+      "src-fda-plausible-mech-draft"
+     ]
     }
    ]
   },
@@ -1316,7 +1539,7 @@ section,header.hero,footer{min-width:0;max-width:100%}
    "text": "An AI therapy app gets regulatory clearance as a supervised treatment",
    "kind": "deployment",
    "origin": "seed",
-   "status": "pending",
+   "status": "slipping",
    "confidence": "low",
    "history": [
     {
@@ -1326,6 +1549,15 @@ section,header.hero,footer{min-width:0;max-width:100%}
      "source_ids": [
       "src-kai-eurekalert",
       "src-therabot-dartmouth"
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "status": "slipping",
+     "reason": "As of 2026-12-01 no generative-AI therapy device is cleared or publicly under FDA review, FDA has issued no guidance after the Nov 2025 DHAC meeting, and 5 more states restricted AI therapy in 2026. Clearance by end-2027 looks behind pace (a non-generative CBT app clearance could still count).",
+     "source_ids": [
+      "src-bloomberglaw-state-ai-therapy",
+      "src-orrick-dhac"
      ]
     }
    ]
@@ -1500,7 +1732,7 @@ section,header.hero,footer{min-width:0;max-width:100%}
    "kind": "deployment",
    "origin": "seed",
    "status": "pending",
-   "confidence": "medium",
+   "confidence": "low",
    "history": [
     {
      "date": "2026-11-14",
@@ -1509,6 +1741,15 @@ section,header.hero,footer{min-width:0;max-width:100%}
      "source_ids": [
       "src-medecon-scribes",
       "src-healio-scribes"
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "status": "pending",
+     "reason": "Doximity: 29% of surveyed physicians used ambient/voice documentation in Jan 2026 (20% in Apr 2025). About 63% of Epic hospitals had adopted a tool by Jun 2025, but use per clinician is partial. Reaching most visits by end of 2027 would need adoption to accelerate sharply. Confidence medium → low.",
+     "source_ids": [
+      "src-doximity-ai-2026",
+      "src-ajmc-epic-ambient"
      ]
     }
    ]
@@ -1521,13 +1762,24 @@ section,header.hero,footer{min-width:0;max-width:100%}
    "kind": "deployment",
    "origin": "seed",
    "status": "pending",
-   "confidence": "medium",
+   "confidence": "low",
    "history": [
     {
      "date": "2026-11-14",
      "status": "pending",
      "reason": "Seeded. Not researched in depth this run.",
      "source_ids": []
+    },
+    {
+     "date": "2026-12-01",
+     "status": "pending",
+     "reason": "Now researched: the MASAI randomized trial (Lancet, Jan 2026) and a Scottish study (Mar 2026) back AI second reads, and Stockholm uses one regionally. But in Jan 2026 only 13% of U.S. imaging leaders reported broad AI use, there is no U.S. billing code, the UK EDITH trial is ongoing and the NSC does not recommend AI. That makes standard use across major systems by 2028 unlikely. Confidence medium → low.",
+     "source_ids": [
+      "src-ajmc-masai",
+      "src-gla-gemini",
+      "src-philips-ahra-ai",
+      "src-ajmc-breast-coverage"
+     ]
     }
    ]
   },
@@ -1624,6 +1876,16 @@ section,header.hero,footer{min-width:0;max-width:100%}
       "src-carbondirect",
       "src-networkworld-google"
      ]
+    },
+    {
+     "date": "2026-12-01",
+     "status": "slipping",
+     "reason": "As of 2026-11-07 PJM's average interconnection timeline is about 8 years, and the queue shrank 10% mainly via withdrawals (LBNL end-2025). FERC's 2026-06-18 large-load orders only start RTO tariff revisions. New nuclear uprate capacity from the Google and Amazon deals lands 2028-2032. Confidence stays low: the cited base case does not reach the target in time.",
+     "source_ids": [
+      "src-gcn-queue",
+      "src-willkie-ferc-large-load",
+      "src-constellation-q3-2026"
+     ]
     }
    ]
   },
@@ -1685,6 +1947,15 @@ section,header.hero,footer{min-width:0;max-width:100%}
      "source_ids": [
       "src-bigissue-ubi"
      ]
+    },
+    {
+     "date": "2026-12-01",
+     "status": "pending",
+     "reason": "Verified the Jan 2026 UK remark: investment minister Lord Stockwood said a UBI could help AI-displaced workers (FT via People Management, 2026-01-30); not government policy. U.S. bills (Kelly AI Horizon Fund, S.5664) are proposals only; nothing enacted.",
+     "source_ids": [
+      "src-pm-stockwood-ubi",
+      "src-kjzz-kelly-fund"
+     ]
     }
    ]
   },
@@ -1725,6 +1996,90 @@ section,header.hero,footer{min-width:0;max-width:100%}
      "reason": "Seeded. Electronics prices are currently rising because of AI-driven memory demand.",
      "source_ids": [
       "src-pcworld-msi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pred-ai-2028-concept-objective",
+   "domain": "ai",
+   "year": 2028,
+   "text": "A frontier lab releases a production model trained with a concept-level objective (for example, Next-Concept Modeling) instead of only next-token prediction",
+   "kind": "deployment",
+   "origin": "agent",
+   "status": "pending",
+   "confidence": "low",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "status": "pending",
+     "reason": "Queued by the spec. Only research models so far (Meta's Large Concept Model, 2024; ConceptLM and Shanghai AI Lab's NCP preview, 2026 arXiv preprints, secondary). No frontier-lab production model.",
+     "source_ids": [
+      "src-meta-lcm",
+      "src-conceptlm",
+      "src-ncp-archpreview"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pred-ai-2029-nontransformer-top10",
+   "domain": "ai",
+   "year": 2029,
+   "text": "A top-10 model on a major independent leaderboard is mainly non-transformer (for example, a state-space or hybrid architecture)",
+   "kind": "capability",
+   "origin": "agent",
+   "status": "pending",
+   "confidence": "medium",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "status": "pending",
+     "reason": "Queued by the spec. Closest so far: Kimi K3.1 Pro (Nov 2026), mostly linear-attention layers, ranks #12 on Artificial Analysis. Whether linear-attention hybrids count as non-transformer is debatable; top closed models don't disclose architecture.",
+     "source_ids": [
+      "src-raschka-kimi-k3",
+      "src-aa-leaderboard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pred-ai-2030-kan-discovery",
+   "domain": "ai",
+   "year": 2030,
+   "text": "A Kolmogorov–Arnold Network model is central to a peer-reviewed scientific discovery",
+   "kind": "impact",
+   "origin": "agent",
+   "status": "pending",
+   "confidence": "low",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "status": "pending",
+     "reason": "Queued by the spec. Peer-reviewed KAN work so far rediscovers known laws rather than new results; most other KAN results are preprints (secondary).",
+     "source_ids": [
+      "src-kan-gmo-cpc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pred-cars-2027-europe",
+   "domain": "cars",
+   "year": 2027,
+   "text": "Paid, fully driverless public robotaxi service operating in at least one European city",
+   "kind": "deployment",
+   "origin": "agent",
+   "status": "pending",
+   "confidence": "medium",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "status": "pending",
+     "reason": "As of November 2026 Europe has only driverless tests (Pony.ai Zagreb, invited riders) and supervised pilots (Wayve/Uber London, MOIA Hamburg); WeRide holds Spain's first L4 passenger permit and targets a Madrid launch.",
+     "source_ids": [
+      "src-pony-q3-2026",
+      "src-weride-q3-call"
      ]
     }
    ]
@@ -1997,13 +2352,14 @@ section,header.hero,footer{min-width:0;max-width:100%}
   {
    "id": "ms-galleri-panel",
    "domain": "healthcare",
-   "date": "2026-10",
+   "date": "2026-09-23",
    "title": "FDA panel backs first multi-cancer blood test",
    "summary": "An FDA advisory panel voted 7-2 (one abstention) that Grail's Galleri test's benefits outweigh its risks. Final FDA decision pending. Month is approximate.",
    "kind": "capability",
    "significance": "major",
    "source_ids": [
-    "src-beckers-galleri"
+    "src-beckers-galleri",
+    "src-grail-panel"
    ],
    "confirms_prediction_ids": [],
    "added": "2026-11-14"
@@ -2081,6 +2437,599 @@ section,header.hero,footer{min-width:0;max-width:100%}
    ],
    "confirms_prediction_ids": [],
    "added": "2026-11-14"
+  },
+  {
+   "id": "ms-metr-th2",
+   "date": "2026-11-20",
+   "title": "METR launches harder TH2 suite; frontier horizon about 40 hours",
+   "summary": "METR's Q4 update adds a successor task suite (TH2, thresholds up to 200h). Pooled TH1.1+TH2 50% horizons are about 40h for GPT-6 Astra and 39h for Opus 5.5 (very wide CIs), doubling roughly every 110 days; up to 27h on the verifiable TH2 subset.",
+   "kind": "capability",
+   "significance": "major",
+   "source_ids": [
+    "src-metr-q4-2026"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "ai",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-metr-openai-loss",
+   "date": "2026-11-24",
+   "title": "OpenAI data shows pretraining loss falling 4-10x faster since early 2026",
+   "summary": "METR analysed OpenAI's published held-out loss for 13 models: since early 2026 loss has dropped far faster than in 2022-2025, though benchmark indices such as Epoch's ECI do not show a matching jump. METR says interpretation is unsettled.",
+   "kind": "capability",
+   "significance": "notable",
+   "source_ids": [
+    "src-metr-pretrain-loss"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "ai",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-openai-rd-selfreport",
+   "date": "2026-11-18",
+   "title": "OpenAI publishes internal AI-research acceleration data",
+   "summary": "OpenAI reports experiments per researcher at 1.68x the 2025 baseline and zero-intervention success on 2-4h internal tasks rising from 23% to 46% (Mar-Oct 2026). Self-reported, no independent evaluator, no overall speedup multiplier.",
+   "kind": "capability",
+   "significance": "notable",
+   "source_ids": [
+    "src-openai-jagged"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "ai",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-fable52",
+   "date": "2026-11-09",
+   "title": "Claude Fable 5.2 tops Artificial Analysis index",
+   "summary": "Anthropic released Fable 5.2 (and restricted Mythos 5.2); it currently ranks first on Artificial Analysis' Intelligence Index, ahead of GPT-6.2 Astra and Gemini 4 Neon.",
+   "kind": "deployment",
+   "significance": "notable",
+   "source_ids": [
+    "src-anth-fable52",
+    "src-aa-leaderboard"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "ai",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-claude-blackhole",
+   "date": "2026-11-17",
+   "title": "Claude agents report solving two open black-hole physics problems",
+   "summary": "Anthropic says background Claude agents ran about six weeks on self-proposed problems, finishing a 2003 Hawking-Page calculation and deriving an optimal modular-bootstrap bound (Lean-verified, checked by one physicist). Preprints, not peer reviewed; company self-report.",
+   "kind": "capability",
+   "significance": "notable",
+   "source_ids": [
+    "src-anth-blackhole"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "ai",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-kimi-k31-hybrid",
+   "date": "2026-11-04",
+   "title": "Mostly linear-attention open model ranks #12 on a major leaderboard",
+   "summary": "Moonshot's Kimi K3.1 Pro uses 69 of 93 layers of Kimi Delta Attention (a linear-attention/state-space-style mixer) and ranks 12th on Artificial Analysis' Intelligence Index, the highest-placed model with a publicly documented non-attention-majority design.",
+   "kind": "capability",
+   "significance": "notable",
+   "source_ids": [
+    "src-raschka-kimi-k3",
+    "src-aa-leaderboard"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "ai",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-google-75pct",
+   "date": "2026-04",
+   "title": "Google says AI generates 75% of its new code",
+   "summary": "Sundar Pichai said about three-quarters of new code at Google is AI-generated and engineer-approved, up from about 25% in Oct 2024 and 50% in fall 2025. Executive claim with no published methodology.",
+   "kind": "deployment",
+   "significance": "major",
+   "source_ids": [
+    "src-semafor-google75",
+    "src-mobilesyrup-google75"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "software",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-bun-rust-port",
+   "date": "2026-05-14",
+   "title": "Claude agents port Bun (~535k lines of Zig) to Rust in 11 days",
+   "summary": "One engineer directed up to ~64 Claude instances that produced ~780k lines of Rust; the full test suite passed on all platforms with none skipped, at about $165k API cost. It ships in Bun 1.4 canary and Claude Code. A port guided by an existing test suite, not greenfield work.",
+   "kind": "capability",
+   "significance": "major",
+   "source_ids": [
+    "src-bun-rust"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "software",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-anth-theorem-formal",
+   "date": "2026-10-22",
+   "title": "Claude machine-proves crash-freedom for 123 open-source libraries",
+   "summary": "Anthropic and Theorem report Rocq proofs (about 180M lines in total) that 239 OSS-Fuzz entry points across 123 libraries never crash on inputs under 64MB, at the RISC-V binary level, finding and patching hundreds of bugs along the way. Company report; proofs rest on stated machine and libc models.",
+   "kind": "capability",
+   "significance": "major",
+   "source_ids": [
+    "src-anth-formal"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "software",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-sonar-65pct",
+   "date": "2026-11-12",
+   "title": "Developers say 65% of committed code is AI-generated or AI-assisted",
+   "summary": "Sonar's survey of 1,026 developers puts AI-generated or significantly assisted code at 65% of commits, up from 42% a year earlier and about a year ahead of respondents' own forecast. Self-reported, broad definition.",
+   "kind": "deployment",
+   "significance": "notable",
+   "source_ids": [
+    "src-sonar-2027"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "software",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-repo-assist",
+   "date": "2026-05-14",
+   "title": "GitHub agent revives 13 largely dormant open-source repos",
+   "summary": "GitHub Next's Repo Assist agent closed 578 issues across 13 repos, with median 8x faster issue closure and 10x faster PR merging. Small scale; human maintainer responsiveness was the main limiting factor.",
+   "kind": "deployment",
+   "significance": "notable",
+   "source_ids": [
+    "src-ghnext-repoassist"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "software",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-metr-mirrorcode",
+   "date": "2026-11-20",
+   "title": "Opus 5.5 reimplements 77% of weeks-to-months programs on MirrorCode",
+   "summary": "METR reports that on MirrorCode, where agents reimplement software against a full test suite, Opus 5.5 solves 77% of medium-to-large programs that would take human experts weeks to months.",
+   "kind": "capability",
+   "significance": "notable",
+   "source_ids": [
+    "src-metr-q4-2026"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "software",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-lambda-cpo-10k",
+   "date": "2026-11-16",
+   "title": "Co-packaged optics switches run a 10,000-GPU production cluster",
+   "summary": "Lambda says it connected more than 10,000 Blackwell Ultra GPUs at its Quebec campus with NVIDIA co-packaged-optics switches and is running production AI workloads; NVIDIA calls it the first large-scale CPO deployment.",
+   "kind": "deployment",
+   "significance": "major",
+   "source_ids": [
+    "src-gcn-lambda-cpo",
+    "src-nvidia-photonics"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "computing",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-epoch-first-gw-sites",
+   "date": "2026-12-01",
+   "title": "Epoch estimates two AI data centers now above 1 GW",
+   "summary": "Epoch AI's tracker puts xAI's Colossus 2 at about 1.25 GW and Anthropic-Amazon New Carlisle at about 1.04 GW of operating IT power. These are independent estimates with roughly 1.4x uncertainty, not company claims.",
+   "kind": "deployment",
+   "significance": "major",
+   "source_ids": [
+    "src-epoch-largest-dc"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "computing",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-quantinuum-5e-6",
+   "date": "2026-10-19",
+   "title": "Quantinuum cuts logical error rate 10x again, to ~5 per million",
+   "summary": "Quantinuum reports 99.9995% logical fidelity with a color code on its Helios machine, and says each step up in code distance cut errors about 12-fold. Company-reported, and the release does not say whether it is peer-reviewed.",
+   "kind": "capability",
+   "significance": "notable",
+   "source_ids": [
+    "src-quantinuum-10x"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "computing",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-vercore-agent-cpu",
+   "date": "2026-02-06",
+   "title": "AI agent designs a tape-out-ready RISC-V CPU in 12 hours",
+   "summary": "Verkor's Design Conductor agent turned a 219-word spec into verified, tape-out-ready layout for a Linux-capable RISC-V core (about 1.48 GHz on the academic ASAP7 kit). It is a preprint, and the chip has not been fabricated.",
+   "kind": "capability",
+   "significance": "notable",
+   "source_ids": [
+    "src-arxiv-vercore"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "computing",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-constellation-uprate-ppas",
+   "date": "2026-11-09",
+   "title": "Google and Amazon contracts fund ~1 GW of new nuclear uprates",
+   "summary": "Constellation reported 20-year deals with Google (about 890 MW of uprates across 11 units, first in 2028) and Amazon (690 MW PPA including a 190 MW Calvert Cliffs expansion for 2030-32), plus a conditional DOE loan of up to $5B. These are contracts. The capacity arrives 2028 and later.",
+   "kind": "deployment",
+   "significance": "notable",
+   "source_ids": [
+    "src-constellation-q3-2026"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "energy",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-helion-orion-licenses",
+   "date": "2026-06",
+   "title": "Helion gets state licenses to build its Orion fusion plant",
+   "summary": "Washington state issued radioactive-materials and air-emissions licenses for Helion's Orion plant in Malaga, letting generator-building work proceed. Helion still targets 2028 for power to Microsoft and calls these the first fusion power plant licenses (company claim).",
+   "kind": "deployment",
+   "significance": "notable",
+   "source_ids": [
+    "src-ans-helion-license"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "energy",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-masai-lancet",
+   "date": "2026-01-29",
+   "title": "Randomized trial: AI-supported mammography screening matches double reading",
+   "summary": "Sweden's MASAI trial (105,915 women, randomized) found AI-supported screening non-inferior on interval cancers (1.55 vs 1.76 per 1,000; 12% fewer, CI crosses 1) with higher sensitivity (80.5% vs 73.8%) and equal specificity. Published in The Lancet; one country, one AI system.",
+   "kind": "capability",
+   "significance": "major",
+   "source_ids": [
+    "src-ajmc-masai",
+    "src-lund-masai"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "healthcare",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-gemini-scotland",
+   "date": "2026-03-13",
+   "title": "NHS Scotland study: AI as second reader lifts breast cancer detection 10%",
+   "summary": "A prospective GEMINI evaluation of 10,889 women in NHS Grampian (Nature Cancer) found AI raised detection by 10.4% and could cut reading workload by over 30%; the best setup used AI in place of one human reader. Simulated workflows, not a randomized trial.",
+   "kind": "capability",
+   "significance": "notable",
+   "source_ids": [
+    "src-gla-gemini"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "healthcare",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-telehealth-2027",
+   "date": "2026-02-03",
+   "title": "Medicare telehealth flexibilities extended through 2027",
+   "summary": "The FY2026 appropriations law extended home and nationwide Medicare telehealth (including audio-only) through Dec 31, 2027. It is not permanent, and CMS's 2027 fee schedule carries the extension forward.",
+   "kind": "deployment",
+   "significance": "notable",
+   "source_ids": [
+    "src-apta-telehealth",
+    "src-ama-pfs2027"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "healthcare",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-cms-sams-2027",
+   "date": "2026-11-04",
+   "title": "Medicare finalizes national pricing for software-based diagnostic analyses",
+   "summary": "CMS's 2027 physician fee schedule renames algorithm-based services 'Software as a Medical Service' and moves 14 software lab-analysis codes to national pricing (most about $750 per service) from Jan 2027. It is an interim step that defers broader AI payment policy, including imaging AI, to future rules.",
+   "kind": "deployment",
+   "significance": "notable",
+   "source_ids": [
+    "src-ama-pfs2027"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "healthcare",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-clevfed-jobfinding",
+   "date": "2026-11-09",
+   "title": "Cleveland Fed: AI-exposed workers take longer to find jobs",
+   "summary": "Since generative AI arrived, unemployment rose about 1 point more in the most AI-exposed occupations than in the least exposed, and about 2 points for ages 23–30. The cause is lower job-finding rates, not more layoffs.",
+   "kind": "impact",
+   "significance": "notable",
+   "source_ids": [
+    "src-clevfed-ai-unemp"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "society",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-challenger-ai-cuts-2026",
+   "date": "2026-11-05",
+   "title": "AI cited in 121,000 announced U.S. job cuts in 2026",
+   "summary": "Through October, employers cited AI in 121,401 announced cuts, about 20% of the total and more than double all of 2025. AI-cited cuts peaked in May and fell to 1,265 in October, and economic conditions overtook AI as the top stated reason. These are stated reasons, not measured causes.",
+   "kind": "impact",
+   "significance": "notable",
+   "source_ids": [
+    "src-challenger-oct26",
+    "src-hcamag-ai-cuts"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "society",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-intismeran-esmo",
+   "date": "2026-10",
+   "title": "Personalized mRNA vaccine cuts melanoma recurrence risk 42% in Phase 3",
+   "summary": "Full INTerpath-001 data at ESMO 2026: intismeran plus Keytruda gave a recurrence-free survival hazard ratio of 0.58 versus Keytruda alone (24-month RFS about 82% vs 70%). Overall survival not yet reported; companies aim to file by end of 2026; not approved.",
+   "kind": "capability",
+   "significance": "major",
+   "source_ids": [
+    "src-ascopost-interpath-esmo",
+    "src-merck-interpath-topline"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "medicine",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-lonvoz-priority",
+   "date": "2026-09-08",
+   "title": "First in vivo CRISPR therapy accepted for FDA priority review",
+   "summary": "FDA accepted Intellia's application for lonvo-z, a one-time in vivo CRISPR treatment for hereditary angioedema, with a decision due March 10, 2027. In Phase 3, 62% of treated patients were attack-free and off other therapy at 6 months vs 11% on placebo. Not approved.",
+   "kind": "capability",
+   "significance": "major",
+   "source_ids": [
+    "src-hcplive-lonvoz",
+    "src-healio-lonvoz"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "medicine",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-risto-cel-pivotal",
+   "date": "2026-11-10",
+   "title": "Base editing gets its first positive pivotal trial",
+   "summary": "Beam's base-edited cell therapy risto-cel met its primary endpoint (freedom from severe pain crises) in 31 sickle cell patients followed 12 months; detailed data not yet released. Beam plans an FDA filing as soon as end of 2026.",
+   "kind": "capability",
+   "significance": "first-ever",
+   "source_ids": [
+    "src-biopharmadive-risto-cel"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "medicine",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-plausible-mech-draft",
+   "date": "2026-02-25",
+   "title": "FDA drafts approval path for bespoke gene editing",
+   "summary": "FDA draft guidance lays out a 'plausible mechanism' framework so individualized gene-editing and RNA therapies for ultra-rare diseases can be approved without randomized trials, including multiple variants under one application. Still a draft.",
+   "kind": "deployment",
+   "significance": "first-ever",
+   "source_ids": [
+    "src-fda-plausible-mech-draft",
+    "src-fr-plausible-mech"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "medicine",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-alz-blood-tests",
+   "date": "2026-08-24",
+   "title": "FDA clears more Alzheimer's blood tests, including a single-marker rule-in/rule-out test",
+   "summary": "Roche's Elecsys pTau217 became the fourth FDA-cleared Alzheimer's blood test (second that week, after C2N's, cleared for adults from 40). Tests aid diagnosis in symptomatic patients only and do not replace clinical evaluation.",
+   "kind": "deployment",
+   "significance": "notable",
+   "source_ids": [
+    "src-alz-elecsys-clearance",
+    "src-roche-ctad-2026"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "medicine",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-leqembi-home-start",
+   "date": "2026-07-13",
+   "title": "Alzheimer's antibody can now be started at home by injection",
+   "summary": "FDA approved weekly subcutaneous Leqembi Iqlik as an initiation dose, so patients no longer need IV infusions to start lecanemab. Approval relied on IV trial efficacy plus matching exposure data; ARIA risk remains.",
+   "kind": "deployment",
+   "significance": "notable",
+   "source_ids": [
+    "src-fda-iqlik-init",
+    "src-pharmexec-iqlik-init"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "medicine",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-mdma-resubmitted",
+   "date": "2026-08",
+   "title": "MDMA therapy for PTSD resubmitted to FDA",
+   "summary": "Resilient Pharmaceuticals (formerly Lykos) reportedly resubmitted its MDMA-assisted therapy application after the 2024 rejection, without a new Phase 3 trial. FDA acceptance and a decision date have not been announced.",
+   "kind": "deployment",
+   "significance": "notable",
+   "source_ids": [
+    "src-hcplive-mdma-resub",
+    "src-maps-mdma-resub"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "mental-health",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-eo-psychedelics",
+   "date": "2026-04-18",
+   "title": "US executive order prioritizes psychedelic treatments",
+   "summary": "Executive Order 14401 directs FDA, DEA and HHS to speed review and scheduling of psychedelic medicines, open a Right to Try route (including ibogaine) and fund state programs. Policy signal; it does not approve or reschedule any drug.",
+   "kind": "deployment",
+   "significance": "notable",
+   "source_ids": [
+    "src-wh-eo14401",
+    "src-pbs-eo-psychedelics"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "mental-health",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-sema-aud-lancet",
+   "date": "2026-04-30",
+   "title": "Semaglutide cuts heavy drinking in Lancet RCT",
+   "summary": "In a 26-week, 108-person placebo-controlled trial in adults with alcohol use disorder and obesity, weekly semaglutide plus CBT reduced heavy drinking days more than placebo plus CBT. Single-center, no post-treatment follow-up.",
+   "kind": "capability",
+   "significance": "notable",
+   "source_ids": [
+    "src-ajmc-sema-aud"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "mental-health",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-optimus-early-production",
+   "date": "2026-10",
+   "title": "Tesla starts early Optimus production in Fremont",
+   "summary": "On its Q3 2026 call Tesla said early production began on a Fremont line built for about 1 million robots a year, but the ramp will take a year or more and outside customer deliveries are planned only around end of 2027.",
+   "kind": "deployment",
+   "significance": "notable",
+   "source_ids": [
+    "src-optimus-q3-nata"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "robotics",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-1x-hayward-factory",
+   "date": "2026-04-30",
+   "title": "1X opens NEO home-robot factory in California",
+   "summary": "1X opened a Hayward plant rated for 10,000 NEO robots a year; first units went to internal testing, and as of late November 2026 no delivery to a paying customer had been publicly verified.",
+   "kind": "deployment",
+   "significance": "notable",
+   "source_ids": [
+    "src-1x-tnw",
+    "src-1x-robozaps"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "robotics",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-fda-autonomy-paper",
+   "date": "2026-11-06",
+   "title": "FDA opens debate on autonomous surgical robots",
+   "summary": "FDA's device center released a discussion paper (not guidance) on judging benefit and risk for robotic devices with autonomous or remote teleoperation capabilities, with comments due 2027-01-05. No fully autonomous surgical robot has U.S. authorization.",
+   "kind": "deployment",
+   "significance": "notable",
+   "source_ids": [
+    "src-fda-autonomy-aha"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "robotics",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-waymo-nashville",
+   "date": "2026-04-07",
+   "title": "Waymo opens fully autonomous rides in Nashville",
+   "summary": "Waymo began admitting public riders to its fully autonomous service in Nashville, its 15th U.S. commercial market (missed in the earlier 14-city count).",
+   "kind": "deployment",
+   "significance": "notable",
+   "source_ids": [
+    "src-waymo-nashville",
+    "src-waymo-freeway-tc"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "cars",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-zoox-nhtsa-exemption",
+   "date": "2026-07-30",
+   "title": "NHTSA lets Zoox charge fares for a robotaxi with no steering wheel",
+   "summary": "NHTSA granted Zoox the first commercial exemption for a purpose-built robotaxi, up to 2,500 vehicles a year for two years; paid rides in Las Vegas followed in August 2026.",
+   "kind": "deployment",
+   "significance": "first-ever",
+   "source_ids": [
+    "src-zoox-cnbc"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "cars",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-apollo-gulf-driverless",
+   "date": "2026-03-30",
+   "title": "Apollo Go runs fully driverless commercial service in Dubai and Abu Dhabi",
+   "summary": "Baidu launched fully driverless public service in Abu Dhabi (January 2026, Yas Island) and Dubai (March 30, 2026); in Q3 it doubled its Dubai fleet and widened the service area. WeRide also runs driverless Uber service in both cities.",
+   "kind": "deployment",
+   "significance": "major",
+   "source_ids": [
+    "src-apollo-abudhabi-gasgoo",
+    "src-apollo-dubai-cnevpost",
+    "src-baidu-q3-2026",
+    "src-weride-q3-call"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "cars",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-pony-zagreb-driverless",
+   "date": "2026-09",
+   "title": "First fully driverless robotaxi rides in Europe (test, Zagreb)",
+   "summary": "Pony.ai ran fully driverless test rides with invited passengers in Zagreb, Croatia, which it calls a European first. These were tests, not paid public service.",
+   "kind": "capability",
+   "significance": "notable",
+   "source_ids": [
+    "src-pony-q3-2026"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "cars",
+   "added": "2026-12-01"
+  },
+  {
+   "id": "ms-aurora-500k-miles",
+   "date": "2026-09",
+   "title": "Aurora passes 500,000 commercial driverless truck miles",
+   "summary": "Aurora reported surpassing 500,000 commercial driverless miles with all loads on time, but its truck production ramp is about six weeks behind and the 200-truck mark slipped to end of February 2027.",
+   "kind": "impact",
+   "significance": "notable",
+   "source_ids": [
+    "src-aurora-q3-2026"
+   ],
+   "confirms_prediction_ids": [],
+   "domain": "cars",
+   "added": "2026-12-01"
   }
  ],
  "roadblocks": [
@@ -2088,139 +3037,164 @@ section,header.hero,footer{min-width:0;max-width:100%}
    "id": "rb-memory",
    "domain": "computing",
    "title": "Memory shortage (DRAM, HBM, NAND)",
-   "summary": "AI servers absorb memory supply; conventional DRAM contract prices rose 90–95% in Q1 2026 and kept climbing. 2027 output may meet only about 60% of demand.",
+   "summary": "Contract prices are still rising but more slowly: conventional DRAM +10-15% QoQ in 4Q26 and +3-8% in 1Q27 (TrendForce). TrendForce's Nov 27 base case has increases fading to flat in 2H27 and declines only from 1Q28. Most new fab output arrives in 2H27, with real volume in 2028. HBM prices are forecast to rise 121% in 2027, and PC DRAM supply is expected to shrink in 2027.",
    "severity": "high",
-   "trend": "worsening",
+   "trend": "stable",
    "first_seen": "2026-11-14",
-   "last_updated": "2026-11-14",
+   "last_updated": "2026-12-01",
    "source_ids": [
     "src-trendforce-q1",
     "src-trendforce-3q",
-    "src-techwire-2027"
+    "src-techwire-2027",
+    "src-trendforce-4q26",
+    "src-trendforce-2028-risk",
+    "src-trendforce-2027-diverge",
+    "src-trendforce-hbm-2027",
+    "src-kitguru-tf-2028"
    ]
   },
   {
    "id": "rb-pc-prices",
    "domain": "computing",
    "title": "Consumer PC and GPU prices rising",
-   "summary": "PC makers expect 20–40% increases in 2026; Nvidia reportedly raised GPU kit prices three times; budget cards may be cut. Micron exited the Crucial consumer brand.",
+   "summary": "IDC expects 2026 PC average prices up about 17%, no relief before end-2027, and no return to 2025 prices. Retail GPU prices in November were well above launch prices; one report cites German-market averages up 38-66% year over year by brand.",
    "severity": "high",
    "trend": "worsening",
    "first_seen": "2026-11-14",
-   "last_updated": "2026-11-14",
+   "last_updated": "2026-12-01",
    "source_ids": [
     "src-pcworld-msi",
-    "src-techinsider-acer"
+    "src-techinsider-acer",
+    "src-idc-pc-2027",
+    "src-dc-gpu-nov"
    ]
   },
   {
    "id": "rb-gw-claims",
    "domain": "computing",
    "title": "Gigawatt data center claims hard to verify",
-   "summary": "Lists of 'first 1 GW' sites conflict and mostly rest on company timelines, not measured IT load.",
+   "summary": "Company 'first gigawatt' claims still conflict, but Epoch AI now publishes independent estimates of operating IT power. As of Dec 1 it puts two sites above 1 GW, with about 1.4x uncertainty.",
    "severity": "low",
-   "trend": "stable",
+   "trend": "easing",
    "first_seen": "2026-11-14",
-   "last_updated": "2026-11-14",
+   "last_updated": "2026-12-01",
    "source_ids": [
-    "src-epoch-gw"
+    "src-epoch-gw",
+    "src-epoch-largest-dc"
    ]
   },
   {
    "id": "rb-measurement",
    "domain": "ai",
    "title": "Capability measurement is saturating",
-   "summary": "METR's time-horizon suite is unreliable above about 16 hours, GPQA Diamond is about 96% saturated, and lab-permitted redactions limited what METR could publish.",
+   "summary": "METR stopped actively updating its TH1.1 page (Sept 2026; reliable only to ~16h) and replaced it with TH2, but human baselines for TH2 are often unobtainable because models beat recruited experts, so task lengths are researcher estimates and 50% horizon CIs span e.g. 13-2,645h. Lab evidence remains partly redacted.",
    "severity": "medium",
    "trend": "worsening",
    "first_seen": "2026-11-14",
-   "last_updated": "2026-11-14",
+   "last_updated": "2026-12-01",
    "source_ids": [
     "src-metr-th",
-    "src-metr-anth"
+    "src-metr-anth",
+    "src-metr-q4-2026",
+    "src-metr-th-page"
    ]
   },
   {
    "id": "rb-code-trust",
    "domain": "software",
    "title": "Trust and review bottlenecks for AI code",
-   "summary": "96% of developers say they don't fully trust AI-generated code; higher volume strains CI and review.",
+   "summary": "Sonar (Nov 2026): 76% of developers say they generate AI code faster than they can verify it, and the share who always check AI code before committing fell from 48% to 39%, even as agreement that AI code is functionally correct rose to 45% (from 29%). Volume is outpacing review.",
    "severity": "medium",
-   "trend": "stable",
+   "trend": "worsening",
    "first_seen": "2026-11-14",
-   "last_updated": "2026-11-14",
+   "last_updated": "2026-12-01",
    "source_ids": [
-    "src-sonar"
+    "src-sonar",
+    "src-sonar-2027"
    ]
   },
   {
    "id": "rb-humanoid-gap",
    "domain": "robotics",
    "title": "Shipments far exceed real deployments",
-   "summary": "Only an estimated 3,000–4,000 humanoids do repeated paid work; Agility's factory ran at about 1.3% of capacity in 2025; home-robot pitches still lean on teleoperation.",
+   "summary": "Analysts count 19,000 to 25,000 humanoids shipped in H1 2026 and forecast more than 50,000 for the full year, but verified paid deployments remain far smaller. Tesla's Optimus only entered early production in October 2026 with outside deliveries planned for end of 2027. 1X's NEO had no publicly verified customer delivery by late November. Figure's deployment counts circulating online (1,200 to 10,000) are not backed by company disclosures.",
    "severity": "medium",
    "trend": "stable",
    "first_seen": "2026-11-14",
-   "last_updated": "2026-11-14",
+   "last_updated": "2026-12-01",
    "source_ids": [
     "src-humanoid-ai2work",
-    "src-1x-eweek"
+    "src-1x-eweek",
+    "src-idc-h1-yangtzeer",
+    "src-humanoid-forbes-aug",
+    "src-optimus-q3-nata",
+    "src-1x-robozaps"
    ]
   },
   {
    "id": "rb-av-variance",
    "domain": "cars",
    "title": "Uneven safety and slow trucking scale-up",
-   "summary": "Waymo's crash advantage ranges from 76% (Phoenix) to none (Austin, small sample). Aurora trimmed its driverless fleet in early 2026 and a partner OEM required an in-cab observer.",
-   "severity": "low",
-   "trend": "stable",
+   "summary": "Safety is uneven and regulators are pushing back. In November 2026 California's DMV barred Waymo from freeways as an 'imminent hazard' after repeated entries into construction zones, and Waymo paused freeway rides nationwide; it filed two NHTSA recalls, and NHTSA opened a recall query into school-bus passing covering about 3,000 vehicles. Trucking scale-up is slow: Aurora's ramp is about six weeks late (200 trucks now due end of February 2027) and Kodiak's highway driverless launch is still pending.",
+   "severity": "medium",
+   "trend": "worsening",
    "first_seen": "2026-11-14",
-   "last_updated": "2026-11-14",
+   "last_updated": "2026-12-01",
    "source_ids": [
     "src-iihs-claims",
     "src-aurora-ttnews",
-    "src-aurora-truckinginfo"
+    "src-aurora-truckinginfo",
+    "src-waymo-freeway-tc",
+    "src-waymo-recall-ij",
+    "src-aurora-q3-2026",
+    "src-kodiak-dtl-tc"
    ]
   },
   {
    "id": "rb-ai-drug-attrition",
    "domain": "medicine",
    "title": "No AI-discovered drug approved yet",
-   "summary": "Despite 100+ programs in trials, approvals are zero and Phase 2 failure rates look similar to traditional drugs. 'AI-discovered' has no standard definition.",
+   "summary": "Despite 100+ programs in trials, approvals are still zero as of Dec 2026; the first test (zasocitinib) is due Q1 2027 and Isomorphic has not publicly dosed a patient. Phase 2 failure rates look similar to traditional drugs and 'AI-discovered' has no standard definition.",
    "severity": "medium",
    "trend": "stable",
    "first_seen": "2026-11-14",
-   "last_updated": "2026-11-14",
+   "last_updated": "2026-12-01",
    "source_ids": [
     "src-intuition-aidrugs",
-    "src-ai2work-zero"
+    "src-ai2work-zero",
+    "src-takeda-zaso"
    ]
   },
   {
    "id": "rb-psychedelic-sched",
    "domain": "mental-health",
    "title": "Psilocybin needs FDA acceptance and DEA rescheduling",
-   "summary": "COMP360's application has not yet been accepted for review; if approved, psilocybin must be rescheduled federally and by states before launch.",
+   "summary": "COMP360's application was completed Nov 9, 2026 under a priority voucher (1-2 month target review), but FDA acceptance had not been announced by Dec 1. Psilocybin is still Schedule I; DEA must reschedule the approved product after approval. An April 2026 executive order pushes agencies to move faster.",
    "severity": "medium",
-   "trend": "stable",
+   "trend": "easing",
    "first_seen": "2026-11-14",
-   "last_updated": "2026-11-14",
+   "last_updated": "2026-12-01",
    "source_ids": [
-    "src-psychtimes-comp360"
+    "src-psychtimes-comp360",
+    "src-ddt-compass-rivals",
+    "src-compass-cnpv",
+    "src-wh-eo14401"
    ]
   },
   {
    "id": "rb-ai-therapy-reg",
    "domain": "mental-health",
    "title": "No cleared generative-AI therapy; conflicts of interest",
-   "summary": "FDA has not cleared any generative-AI therapy app; key trial evidence is small or company-linked.",
+   "summary": "FDA has still not cleared any generative-AI therapy app and has issued no guidance following its Nov 2025 advisory committee. Eight US states now restrict AI therapy chatbots (five added in 2026), and key trial evidence is small or company-linked.",
    "severity": "medium",
-   "trend": "stable",
+   "trend": "worsening",
    "first_seen": "2026-11-14",
-   "last_updated": "2026-11-14",
+   "last_updated": "2026-12-01",
    "source_ids": [
     "src-therabot-dartmouth",
-    "src-kai-eurekalert"
+    "src-kai-eurekalert",
+    "src-bloomberglaw-state-ai-therapy",
+    "src-orrick-dhac"
    ]
   },
   {
@@ -2255,42 +3229,106 @@ section,header.hero,footer{min-width:0;max-width:100%}
    "id": "rb-grid",
    "domain": "energy",
    "title": "Grid connection backlogs",
-   "summary": "Data centers wait 3–4 years in PJM/ERCOT load zones and longer in Northern Virginia; transformer and switchgear lead times are 18–24 months.",
+   "summary": "US generation queues shrank 10% to ~2,061 GW at end-2025 (LBNL), mostly through withdrawals, and PJM's average interconnection time has grown to about 8 years. On the load side, ERCOT large-load requests run to hundreds of GW. FERC's June 18, 2026 show-cause orders gave all six RTOs 60 days to justify or revise their large-load (>50 MW) interconnection rules. This is a process step, not yet faster connections.",
    "severity": "high",
    "trend": "worsening",
    "first_seen": "2026-11-14",
-   "last_updated": "2026-11-14",
+   "last_updated": "2026-12-01",
    "source_ids": [
     "src-carbondirect",
-    "src-networkworld-google"
+    "src-networkworld-google",
+    "src-gcn-queue",
+    "src-lbnl-queued-2026",
+    "src-willkie-ferc-large-load"
    ]
   },
   {
    "id": "rb-fusion-timeline",
    "domain": "energy",
    "title": "Fusion timelines slipping",
-   "summary": "SPARC first plasma now looks like 2027; Helion hasn't claimed breakeven while targeting grid power by 2028.",
+   "summary": "CFS still says SPARC turns on in 2027, with Q>1 soon after (Nov 2 post). But it reportedly had only 8 of 18 toroidal-field magnets installed by late September, against a target of all 18 by end of summer. Helion has state licenses and is building Orion for a 2028 target, while Polaris has not published electricity results.",
    "severity": "medium",
    "trend": "stable",
    "first_seen": "2026-11-14",
-   "last_updated": "2026-11-14",
+   "last_updated": "2026-12-01",
    "source_ids": [
-    "src-tc-helion"
+    "src-tc-helion",
+    "src-cfs-q1-rev",
+    "src-ventureatlas-sparc",
+    "src-ans-helion-license"
    ]
   },
   {
    "id": "rb-entry-jobs",
    "domain": "society",
    "title": "Entry-level hiring squeeze",
-   "summary": "Young workers in AI-exposed jobs face a widening employment gap; Fed researchers say weak overall hiring explains more of youth unemployment than AI. Labor's income share hit a record low.",
+   "summary": "Young workers in AI-exposed jobs face a widening employment gap (19% for ages 22–25, Stanford). The Cleveland Fed (Nov 2026) finds the gap comes through slower hiring, with unemployment for exposed 23–30-year-olds about 2 points higher, not through layoffs. Other Fed studies weigh weak overall hiring more heavily than AI. Labor's income share hit a record low.",
    "severity": "medium",
    "trend": "worsening",
    "first_seen": "2026-11-14",
-   "last_updated": "2026-11-14",
+   "last_updated": "2026-12-01",
    "source_ids": [
     "src-stanford-canaries",
     "src-bgov-stlfed",
-    "src-axios-prod"
+    "src-axios-prod",
+    "src-clevfed-ai-unemp"
+   ]
+  },
+  {
+   "id": "rb-us-clean-cost-inflation",
+   "domain": "energy",
+   "title": "US solar and storage costs rising",
+   "summary": "Lazard's 2026 LCOE+ shows unsubsidized US utility solar at $40-98/MWh (about 18% higher year over year) and 4-hour storage LCOS at $210-292/MWh, about 27% above 2020. It blames tariffs, FEOC sourcing rules, interest rates and supply-chain repricing. Global battery pack prices were still falling as of BNEF's 2025 survey.",
+   "severity": "medium",
+   "trend": "worsening",
+   "first_seen": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "source_ids": [
+    "src-lazard-lcoe-2026",
+    "src-pvmag-lazard-2026",
+    "src-bnef-2025"
+   ]
+  },
+  {
+   "id": "rb-imaging-payment",
+   "domain": "healthcare",
+   "title": "No payment path for AI imaging reads",
+   "summary": "The U.S. has no accepted billing code for AI mammography reads, so facilities absorb the cost or charge patients (a RadNet executive says about 35% of its patients pay). CMS deferred AI payment policy beyond an interim software category. The UK National Screening Committee does not yet recommend AI in NHS breast screening while the EDITH trial runs. Only 13% of U.S. imaging leaders report broad AI use.",
+   "severity": "medium",
+   "trend": "stable",
+   "first_seen": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "source_ids": [
+    "src-ajmc-breast-coverage",
+    "src-ama-pfs2027",
+    "src-philips-ahra-ai"
+   ]
+  },
+  {
+   "id": "rb-gene-editing-cost",
+   "domain": "medicine",
+   "title": "Gene-editing cures still cost about $2 million",
+   "summary": "Casgevy's US list price remains $2.2 million and uptake is in the tens to low hundreds of patients a year; Intellia says lonvo-z will be priced at a premium. Access is widening through reimbursement deals, not lower prices.",
+   "severity": "high",
+   "trend": "stable",
+   "first_seen": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "source_ids": [
+    "src-hcplive-lonvoz"
+   ]
+  },
+  {
+   "id": "rb-china-permit-pause",
+   "domain": "cars",
+   "title": "China paused new robotaxi permits after Wuhan outage",
+   "summary": "On 2026-03-31 dozens to 200 Apollo Go robotaxis stalled in Wuhan, with passengers stuck and at least three crashes reported. China paused new autonomous-vehicle permits and fleet expansion from late April; a safety review ended in June and approvals restarted in selected cities in July, with some Wuhan cars back with safety drivers.",
+   "severity": "medium",
+   "trend": "easing",
+   "first_seen": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "source_ids": [
+    "src-wuhan-outage-carexpert",
+    "src-china-restart-electrive"
    ]
   }
  ],
@@ -2816,6 +3854,906 @@ section,header.hero,footer{min-width:0;max-width:100%}
    "published": "undated",
    "accessed": "2026-11-14",
    "type": "secondary"
+  },
+  {
+   "id": "src-metr-q4-2026",
+   "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+   "publisher": "METR",
+   "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+   "published": "2026-11-20",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-metr-th-page",
+   "title": "Task-Completion Time Horizons of Frontier AI Models",
+   "publisher": "METR",
+   "url": "https://metr.org/time-horizons/",
+   "published": "2026-09-08",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-metr-pretrain-loss",
+   "title": "Interpreting a recent acceleration in pretraining loss",
+   "publisher": "METR",
+   "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/",
+   "published": "2026-11-24",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-openai-jagged",
+   "title": "Research acceleration: The jagged frontier",
+   "publisher": "OpenAI",
+   "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+   "published": "2026-11-18",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-anth-fable52",
+   "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+   "published": "2026-11-09",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-anth-blackhole",
+   "title": "Claude Fable 5.2 solves two open problems in the physics of black holes",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+   "published": "2026-11-17",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-aa-leaderboard",
+   "title": "LLM Leaderboard: Intelligence Index",
+   "publisher": "Artificial Analysis",
+   "url": "https://artificialanalysis.ai/leaderboards/models",
+   "published": "2026",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-raschka-kimi-k3",
+   "title": "Kimi K3 Architecture Notes (with K3.1 Pro update)",
+   "publisher": "Sebastian Raschka",
+   "url": "https://sebastianraschka.com/blog/2026/kimi-k3-architecture-notes.html",
+   "published": "2026-07-28",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-meta-lcm",
+   "title": "Large Concept Models: Language Modeling in a Sentence Representation Space",
+   "publisher": "Meta AI (arXiv 2412.08821)",
+   "url": "https://ai.meta.com/research/publications/large-concept-models-language-modeling-in-a-sentence-representation-space/",
+   "published": "2024-12",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-conceptlm",
+   "title": "Next Concept Prediction in Discrete Latent Space Leads to Stronger Language Models",
+   "publisher": "arXiv (SJTU LUMIA Lab / Shanghai AI Lab)",
+   "url": "https://arxiv.org/abs/2602.08984",
+   "published": "2026-02-09",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-ncp-archpreview",
+   "title": "NCP-ArchPreview Technical Report: Moving towards Latent Space Language Models through Next Concept Prediction",
+   "publisher": "arXiv / Hugging Face Papers (Shanghai AI Laboratory)",
+   "url": "https://huggingface.co/papers/2609.10715",
+   "published": "2026-09",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-kan-gmo-cpc",
+   "title": "Discovering the Gell-Mann-Okubo formula with Kolmogorov-Arnold networks",
+   "publisher": "Chinese Physics C 50(10) 103107",
+   "url": "https://hepnp.ihep.ac.cn/article/doi/10.1088/1674-1137/ae8006",
+   "published": "2026-10",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-octoverse-2026",
+   "title": "Octoverse: Commits, pushes reach new highs in 2026 as developers build with agents",
+   "publisher": "GitHub",
+   "url": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/",
+   "published": "2026-10-28",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-sonar-2027",
+   "title": "State of Code Developer Survey Report 2027",
+   "publisher": "Sonar",
+   "url": "https://www.sonarsource.com/blog/state-of-code-developer-survey-report-2027/",
+   "published": "2026-11-12",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-dx-q2-2026",
+   "title": "AI in engineering: Q2 2026 benchmarks research readout (podcast ep. 114)",
+   "publisher": "DX",
+   "url": "https://getdx.com/podcast/ai-in-engineering-q2-2026-benchmarks-research-readout/",
+   "published": "2026",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-semafor-google75",
+   "title": "Google CEO says 75% of company's new code is AI-generated",
+   "publisher": "Semafor",
+   "url": "https://www.semafor.com/article/04/24/2026/google-ceo-says-75-of-companys-new-code-is-ai-generated",
+   "published": "2026-04-24",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-mobilesyrup-google75",
+   "title": "AI is generating most of Google's code",
+   "publisher": "MobileSyrup",
+   "url": "https://mobilesyrup.com/2026/04/24/ai-is-generating-most-of-googles-code/",
+   "published": "2026-04-24",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-bun-rust",
+   "title": "Rewriting Bun in Rust",
+   "publisher": "Bun (Anthropic)",
+   "url": "https://bun.com/blog/bun-in-rust",
+   "published": "2026-07-08",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-anth-formal",
+   "title": "Formal verification of production software with Claude",
+   "publisher": "Anthropic",
+   "url": "https://www.anthropic.com/research/formal-verification",
+   "published": "2026-10-22",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-ghnext-repoassist",
+   "title": "The Impact of Automated Repository Maintenance Assistance",
+   "publisher": "GitHub Next",
+   "url": "https://githubnext.com/posts/dsyme-impact-automated-repo-maintenance/",
+   "published": "2026-05-14",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-trendforce-2028-risk",
+   "title": "Limited Demand Visibility and Growing Supply Chain Caution Heighten Risk of DRAM Contract Price Declines in 2028, Says TrendForce",
+   "publisher": "TrendForce",
+   "url": "https://www.trendforce.com/presscenter/news/20261127-13327.html",
+   "published": "2026-11-27",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-kitguru-tf-2028",
+   "title": "RAM prices may finally start falling in 2028 according to TrendForce",
+   "publisher": "KitGuru",
+   "url": "https://www.kitguru.net/channel/generaltech/joao-silva/ram-prices-may-finally-start-falling-in-2028-according-to-trendforce/",
+   "published": "2026-11",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-trendforce-4q26",
+   "title": "AI Server Demand Sustains Memory Contract Price Increases in 4Q26, While Consumer-Side Pressure Persists, Says TrendForce",
+   "publisher": "TrendForce",
+   "url": "https://www.trendforce.com/presscenter/news/20260930-13258.html",
+   "published": "2026-09-30",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-trendforce-hbm-2027",
+   "title": "HBM Supply Constraints Persist, 2027 Price Outlook Revised Upward with Blended ASP Forecast to Rise 121% YoY",
+   "publisher": "TrendForce",
+   "url": "https://www.trendforce.com/presscenter/news/20260929-13255.html",
+   "published": "2026-09-29",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-trendforce-2027-diverge",
+   "title": "2027 Memory Market Sees Diverging DRAM, NAND Trends",
+   "publisher": "I-Connect007 (TrendForce release)",
+   "url": "https://iconnect007.com/article/150995/2027-memory-market-sees-diverging-dram-nand-trends/150992/design",
+   "published": "2026-07-30",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-idc-pc-2027",
+   "title": "PC market enters volatile territory as memory shortage persists through 2027",
+   "publisher": "IDC",
+   "url": "https://www.idc.com/resource-center/blog/pc-market-enters-volatile-territory-as-memory-shortage-persists-through-2027/",
+   "published": "2026-06-02",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-dc-gpu-nov",
+   "title": "NVIDIA RTX 5080 Reaches $2,250 as Graphics Card Prices Surge Across AMD, Intel and GeForce Lineups",
+   "publisher": "Digital Citizen",
+   "url": "https://www.digitalcitizen.life/nvidia-rtx-5080-reaches-2250-as-graphics-card-prices-surge-across-amd-intel-and-geforce-lineups/",
+   "published": "2026-11",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-epoch-largest-dc",
+   "title": "Largest AI data centers by power capacity",
+   "publisher": "Epoch AI",
+   "url": "https://epoch.ai/graphs/largest-ai-data-centers-by-power-capacity",
+   "published": "2026-12-01",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-quantinuum-10x",
+   "title": "Quantinuum Breaks Error-Correction World Record by 10x",
+   "publisher": "Quantinuum",
+   "url": "https://www.quantinuum.com/press-releases/quantinuum-breaks-error-correction-world-record-by-10x-validating-its-leading-path-to-fault-tolerant-quantum-computing-by-2029",
+   "published": "2026-10-19",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-gcn-lambda-cpo",
+   "title": "Lambda connects 10,000 Blackwell Ultra GPUs with NVIDIA photonics switches",
+   "publisher": "GCN",
+   "url": "https://gcn.com/?p=23342",
+   "published": "2026-11-18",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-nvidia-photonics",
+   "title": "NVIDIA Silicon Photonics",
+   "publisher": "NVIDIA",
+   "url": "https://www.nvidia.com/silicon-photonics/",
+   "published": "2026",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-trendforce-cpo",
+   "title": "NVIDIA architecture drives optical interconnects; CPO in AI data centers rising",
+   "publisher": "I-Connect007 (TrendForce release)",
+   "url": "https://iconnect007.com/article/149154/nvidia-architecture-drives-optical-interconnects-cpo-in-ai-data-centers-rising/149151/ein",
+   "published": "2026-03-11",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-arxiv-vercore",
+   "title": "Design Conductor: An agent autonomously builds a 1.5 GHz Linux-capable RISC-V CPU",
+   "publisher": "arXiv (Verkor)",
+   "url": "https://arxiv.org/abs/2603.08716",
+   "published": "2026-02-06",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-cfs-q1-rev",
+   "title": "How CFS will rev up our SPARC tokamak for its Q>1 fusion moment",
+   "publisher": "Commonwealth Fusion Systems",
+   "url": "https://blog.cfs.energy/how-cfs-will-rev-up-our-sparc-tokamak-for-its-q1-fusion-moment/",
+   "published": "2026-11-02",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-ventureatlas-sparc",
+   "title": "SPARC - Commonwealth Fusion Systems",
+   "publisher": "Venture Atlas",
+   "url": "https://www.ventureatlas.org/product/commonwealth-fusion-systems-sparc",
+   "published": "2026",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-ans-helion-license",
+   "title": "Helion secures new licenses from Washington",
+   "publisher": "American Nuclear Society (Nuclear Newswire)",
+   "url": "https://www.ans.org/news/2026-06-23/article-8140/helion-secures-new-licenses-from-washington/",
+   "published": "2026-06-23",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-lazard-lcoe-2026",
+   "title": "Battery storage costs up 27% since 2020, says Lazard",
+   "publisher": "ESS News",
+   "url": "https://www.ess-news.com/2026/07/13/battery-storage-costs-up-27-since-2020-says-lazard/",
+   "published": "2026-07-13",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-pvmag-lazard-2026",
+   "title": "U.S. solar LCOE on the rise, Lazard says",
+   "publisher": "pv magazine USA",
+   "url": "https://pv-magazine-usa.com/2026/07/13/u-s-solar-lcoe-on-the-rise-lazard-says/",
+   "published": "2026-07-13",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-willkie-ferc-large-load",
+   "title": "FERC Directs Grid Operators to Reform Procedures for Large Loads Connecting to the Bulk Transmission System",
+   "publisher": "Willkie Farr & Gallagher",
+   "url": "https://www.willkie.com/publications/2026/06/ferc-directs-grid-operators-to-reform-procedures-for-large-loads-connecting-to-the-bulk-transmission",
+   "published": "2026-06-30",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-lbnl-queued-2026",
+   "title": "Queued Up: 2026 Edition, Characteristics of Power Plants Seeking Transmission Interconnection As of the End of 2025",
+   "publisher": "Lawrence Berkeley National Laboratory",
+   "url": "https://emp.lbl.gov/publications/queued-2026-edition-characteristics",
+   "published": "2026-06",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-gcn-queue",
+   "title": "Battery storage queue backlog remains above 2,000 gigawatts despite FERC reforms",
+   "publisher": "GCN",
+   "url": "https://gcn.com/?p=23076",
+   "published": "2026-11-07",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-constellation-q3-2026",
+   "title": "Constellation Reports Third Quarter 2026 Results",
+   "publisher": "Constellation Energy (via Finviz/Business Wire)",
+   "url": "https://finviz.com/news/418842/constellation-reports-third-quarter-2026-results",
+   "published": "2026-11-09",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-doximity-ai-2026",
+   "title": "2026 State of AI in Medicine Report",
+   "publisher": "Doximity",
+   "url": "https://www.doximity.com/reports/state-of-ai-medicine-report/2026",
+   "published": "2026",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-ajmc-epic-ambient",
+   "title": "Ambient AI Tool Adoption in US Hospitals and Associated Factors",
+   "publisher": "American Journal of Managed Care",
+   "url": "https://www.ajmc.com/view/ambient-ai-tool-adoption-in-us-hospitals-and-associated-factors",
+   "published": "2026-01-27",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-ajmc-masai",
+   "title": "AI-Supported Mammography Caught More Cancers During Screening (MASAI, The Lancet 2026;407:505-514, doi 10.1016/S0140-6736(25)02464-X)",
+   "publisher": "AJMC",
+   "url": "https://ajmc.com/view/ai-supported-mammography-caught-more-cancers-during-screening",
+   "published": "2026-01-29",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-lund-masai",
+   "title": "AI support in breast cancer screening: fewer missed cancer cases",
+   "publisher": "Lund University",
+   "url": "https://www.medicine.lu.se/article/ai-support-breast-cancer-screening-fewer-missed-cancer-cases",
+   "published": "2026-01",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-gla-gemini",
+   "title": "Pioneering study finds AI increases cancer detection by more than 10 percent (Nature Cancer, GEMINI)",
+   "publisher": "University of Glasgow",
+   "url": "https://www.gla.ac.uk/news/archiveofnews/2026/march/headline_1254128_en.html",
+   "published": "2026-03-13",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-philips-ahra-ai",
+   "title": "The state of AI in diagnostic imaging: readiness, resources and risk tolerance (Philips/AHRA member survey 2025)",
+   "publisher": "Philips",
+   "url": "https://www.documents.philips.com/assets/20260123/bbc8f7571d8347f0aa22b3db011b43bc.pdf",
+   "published": "2026-01",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-ajmc-breast-coverage",
+   "title": "AI in Breast Cancer Care Outpaces Coverage and Guidelines",
+   "publisher": "AJMC",
+   "url": "https://www.ajmc.com/view/ai-in-breast-cancer-care-outpaces-coverage-and-guidelines",
+   "published": "2026-07-21",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-ama-pfs2027",
+   "title": "2027 Medicare Physician Payment Schedule and QPP Final Rule Summary",
+   "publisher": "American Medical Association",
+   "url": "https://www.ama-assn.org/system/files/ama-2027-mpfs-final-rule-summary.pdf",
+   "published": "2026-11",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-grail-panel",
+   "title": "FDA Advisory Committee Votes in Favor of Approval of GRAIL's Galleri Multi-Cancer Early Detection Test",
+   "publisher": "GRAIL",
+   "url": "https://grail.com/press-releases/fda-advisory-committee-votes-in-favor-of-approval-of-grails-galleri-multi-cancer-early-detection-test/",
+   "published": "2026-09-23",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-apta-telehealth",
+   "title": "Medicare Telehealth Flexibilities Extended Through Dec. 31, 2027",
+   "publisher": "APTA",
+   "url": "https://www.apta.org/article/2026/02/04/medicare-telehealth-flexibilities-extended-through-dec.-31-2027",
+   "published": "2026-02-04",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-clevfed-ai-unemp",
+   "title": "Job Finding and Unemployment in the Age of AI (Economic Commentary 2026-26)",
+   "publisher": "Federal Reserve Bank of Cleveland",
+   "url": "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai",
+   "published": "2026-11-09",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-challenger-oct26",
+   "title": "October Layoffs at Three-Year Low; Seasonal Hiring Plans Up 26%",
+   "publisher": "Challenger, Gray & Christmas",
+   "url": "https://www.challengergray.com/blog/october-layoffs-at-three-year-low-seasonal-hiring-plans-up-26/",
+   "published": "2026-11-05",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-hcamag-ai-cuts",
+   "title": "AI blamed for 121,401 job cuts, but the labor data isn't buying it",
+   "publisher": "HR Executive / HCAMag",
+   "url": "https://www.hcamag.com/us/specialization/transformation/ai-blamed-for-121401-job-cuts-but-the-labor-data-isnt-buying-it/594129",
+   "published": "2026-11-05",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-pm-stockwood-ubi",
+   "title": "Universal basic income needed to support workers displaced by AI, minister says",
+   "publisher": "People Management",
+   "url": "https://www.peoplemanagement.co.uk/article/1946845/universal-basic-income-needed-support-workers-displaced-ai-minister-says",
+   "published": "2026-01-30",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-kjzz-kelly-fund",
+   "title": "Sen. Kelly proposes federal trust fund to shield workers from large-scale AI-related job losses",
+   "publisher": "KJZZ",
+   "url": "https://www.kjzz.org/text/politics/2026-09-25/sen-kelly-proposes-federal-trust-fund-to-shield-workers-from-large-scale-ai-related-job-losses",
+   "published": "2026-09-25",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-merck-interpath-topline",
+   "title": "Merck and Moderna announce Phase 3 INTerpath-001 trial of intismeran autogene plus KEYTRUDA met endpoints of RFS and DMFS",
+   "publisher": "Merck",
+   "url": "https://www.merck.com/news/merck-and-moderna-announce-phase-3-interpath-001-trial-of-intismeran-autogene-plus-keytruda-met-endpoints-of-recurrence-free-survival-rfs-and-distant-metastasis-free-survival-dmfs-in-patient/",
+   "published": "2026-08-19",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-ascopost-interpath-esmo",
+   "title": "High-risk melanoma: personalized mRNA vaccine plus immunotherapy reduces risk of recurrence after surgery",
+   "publisher": "The ASCO Post",
+   "url": "https://ascopost.com/news/october-2026/high-risk-melanoma-personalized-mrna-vaccine-plus-immunotherapy-reduces-risk-of-recurrence-after-surgery/",
+   "published": "2026-10-26",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-zacks-intismeran-filing",
+   "title": "Can Moderna's first cancer therapy win FDA approval in 2027?",
+   "publisher": "Zacks",
+   "url": "https://zacks.com/stock/news/3026694/can-moderna-s-first-cancer-therapy-win-fda-approval-in-2027",
+   "published": "2026",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-hcplive-lonvoz",
+   "title": "Lonvo-z BLA accepted by FDA with priority review for HAE",
+   "publisher": "HCPLive",
+   "url": "https://www.hcplive.com/view/lonvo-z-bla-accepted-fda-priority-review-hae",
+   "published": "2026-09-08",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-healio-lonvoz",
+   "title": "FDA grants priority review to lonvoguran ziclumeran for hereditary angioedema",
+   "publisher": "Healio",
+   "url": "https://www.healio.com/news/allergy-asthma/20260925/fda-grants-priority-review-to-lonvoguran-ziclumeran-for-hereditary-angioedema",
+   "published": "2026-09-25",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-biopharmadive-risto-cel",
+   "title": "Beam's base editing therapy risto-cel meets goal in pivotal sickle cell trial",
+   "publisher": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/beam-sickle-cell-base-editing-risto-cel-results/874242/",
+   "published": "2026-11-10",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-fda-plausible-mech-draft",
+   "title": "Considerations for the use of the plausible mechanism framework to develop individualized therapies (draft guidance)",
+   "publisher": "U.S. FDA",
+   "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-plausible-mechanism-framework-develop-individualized-therapies-target-specific",
+   "published": "2026-02",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-fr-plausible-mech",
+   "title": "Federal Register notice of availability: plausible mechanism framework draft guidance",
+   "publisher": "Federal Register",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-02-25/html/2026-03713.htm",
+   "published": "2026-02-25",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-alz-elecsys-clearance",
+   "title": "FDA clearance of Elecsys pTau217 blood test for Alzheimer's",
+   "publisher": "Alzheimer's Association",
+   "url": "https://www.alz.org/news/2026/fda-clearance-elecsys-ptau217-blood-test-alzheimers",
+   "published": "2026-08-24",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-pharmexec-iqlik-init",
+   "title": "FDA approves Leqembi Iqlik subcutaneous injection for early Alzheimer's (initiation dose)",
+   "publisher": "PharmExec",
+   "url": "https://www.pharmexec.com/view/fda-approves-leqembi-iqlik-subcutaneous-injection-early-alzheimer",
+   "published": "2026-07-14",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-fda-iqlik-init",
+   "title": "FDA approves first at-home starting dose for Alzheimer's disease treatment",
+   "publisher": "U.S. FDA",
+   "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-first-home-starting-dose-alzheimers-disease-treatment",
+   "published": "2026-07-13",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-roche-ctad-2026",
+   "title": "Roche to present Alzheimer's data at CTAD 2026 (trontinemab, PrevenTRON, Elecsys pTau blood tests)",
+   "publisher": "Roche",
+   "url": "https://www.roche.com/media/releases/med-cor-2026-11-10",
+   "published": "2026-11-10",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-ddt-compass-rivals",
+   "title": "Psychedelic pioneer Compass files for FDA approval as rivals close in",
+   "publisher": "Drug Discovery & Development",
+   "url": "https://www.drugdiscoverytrends.com/psychedelic-pioneer-compass-files-for-fda-approval-as-rivals-close-in/",
+   "published": "2026-11-10",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-compass-cnpv",
+   "title": "Compass Pathways announces FDA granted NDA rolling review request and awarded Commissioner's National Priority Voucher",
+   "publisher": "Compass Pathways",
+   "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Granted-NDA-Rolling-Review-Request-and-Awarded-Commissioners-National-Priority-Voucher/default.aspx",
+   "published": "2026-04-24",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-hcplive-mdma-resub",
+   "title": "MDMA-assisted therapy NDA resubmitted to FDA for PTSD",
+   "publisher": "HCPLive",
+   "url": "https://www.hcplive.com/view/mdma-assisted-therapy-nda-resubmitted-fda-ptsd",
+   "published": "2026-08-10",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-maps-mdma-resub",
+   "title": "MAPS responds to report of progress for MDMA-assisted therapy for PTSD with FDA",
+   "publisher": "MAPS",
+   "url": "https://maps.org/?p=360957",
+   "published": "2026-08-10",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-wh-eo14401",
+   "title": "Executive Order 14401: Accelerating Medical Treatments for Serious Mental Illness",
+   "publisher": "The White House",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/04/accelerating-medical-treatments-for-serious-mental-illness/",
+   "published": "2026-04-18",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-pbs-eo-psychedelics",
+   "title": "Trump signs order to speed review of psychedelics",
+   "publisher": "PBS NewsHour (AP)",
+   "url": "https://www.pbs.org/newshour/politics/trump-signs-order-to-speed-review-of-psychedelics",
+   "published": "2026-04-18",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-orrick-dhac",
+   "title": "FDA's Digital Health Advisory Committee considers generative AI therapy chatbots for depression",
+   "publisher": "Orrick",
+   "url": "https://www.orrick.com/en/insights/2025/11/fdas-digital-health-advisory-committee-considers-generative-ai-therapy-chatbots-for-depression",
+   "published": "2025-11",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-bloomberglaw-state-ai-therapy",
+   "title": "AI therapy chatbots spur states to act over patient safety fears",
+   "publisher": "Bloomberg Law",
+   "url": "https://news.bloomberglaw.com/privacy-and-data-security/ai-therapy-chatbots-spur-states-to-act-over-patient-safety-fears",
+   "published": "2026-08-03",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-beckers-7-states",
+   "title": "The 7 states that ban AI therapy chatbots",
+   "publisher": "Becker's Hospital Review",
+   "url": "https://www.beckershospitalreview.com/legal-regulatory-issues/the-7-states-that-ban-ai-therapy-chatbots/",
+   "published": "2026",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-ajmc-sema-aud",
+   "title": "GLP-1s reduce heavy drinking days in patients with obesity, alcohol use disorder",
+   "publisher": "AJMC",
+   "url": "https://www.ajmc.com/view/glp-1s-reduce-heavy-drinking-days-in-patients-with-obesity-alcohol-use-disorder",
+   "published": "2026-04-30",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-idc-h1-yangtzeer",
+   "title": "IDC survey puts AgiBot far ahead in global humanoid robot market in 26H1",
+   "publisher": "The Yangtzeer",
+   "url": "https://yangtzeer.com/news/startups/idc-agibot-global-humanoid/",
+   "published": "2026-10-01",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-humanoid-forbes-aug",
+   "title": "Humanoid Robot Shipments Up 300%: Up To 30,000 So Far In 2026",
+   "publisher": "Forbes (via Yahoo Finance)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/humanoid-robot-shipments-300-30-220220860.html",
+   "published": "2026-08-20",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-optimus-q3-nata",
+   "title": "Tesla Q3 2026 Earnings Call Recap: Everything You Need to Know",
+   "publisher": "Not a Tesla App",
+   "url": "https://www.notateslaapp.com/news/4867/tesla-q3-2026-earnings-call-recap-everything-you-need-to-know",
+   "published": "2026-10-22",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-1x-tnw",
+   "title": "OpenAI-backed 1X opens California factory targeting 10,000 home humanoid robots in year one",
+   "publisher": "The Next Web",
+   "url": "https://thenextweb.com/news/1x-neo-humanoid-factory-hayward-10000-home-robots",
+   "published": "2026-05-01",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-1x-robozaps",
+   "title": "1X NEO: $20,000 Price, Release Date & Delivery Status (fact-checked 2026-11-25)",
+   "publisher": "Robozaps",
+   "url": "https://blog.robozaps.com/b/1x-neo-review",
+   "published": "2026-11",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-fda-autonomy-aha",
+   "title": "FDA seeks comments on discussion paper about benefits and risks of autonomous robotic medical devices",
+   "publisher": "American Hospital Association",
+   "url": "https://www.aha.org/news/headline/2026-11-09-fda-seeks-comments-discussion-paper-about-benefits-and-risks-autonomous-robotic-medical-devices",
+   "published": "2026-11-09",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-baidu-q3-2026",
+   "title": "Baidu Announces Third Quarter 2026 Results (Form 6-K exhibit)",
+   "publisher": "Baidu via SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001329099/000119312526462286/d767848dex991.htm",
+   "published": "2026-11-16",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-pony-q3-2026",
+   "title": "Pony AI Inc. Reports Third Quarter 2026 Financial Results (Form 6-K exhibit)",
+   "publisher": "Pony AI via SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001969302/000110465926129308/tm2629888d1_ex99-1.htm",
+   "published": "2026-11-18",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-weride-q3-call",
+   "title": "WeRide (WRD) Q3 2026 Earnings Call Transcript",
+   "publisher": "The Motley Fool",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/20/weride-wrd-q3-2026-earnings-call-transcript/",
+   "published": "2026-11-20",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-waymo-freeway-tc",
+   "title": "Waymo suspends freeway rides nationwide after California DMV order",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/17/waymo-suspends-freeway-rides-nationwide-after-california-dmv-order/",
+   "published": "2026-11-17",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-waymo-recall-ij",
+   "title": "Waymo Recalls Self-Driving Cars Over Closed Freeway Lanes, Manual Traffic Control",
+   "publisher": "Insurance Journal (Reuters)",
+   "url": "https://www.insurancejournal.com/news/national/2026/11/24/893481.htm",
+   "published": "2026-11-24",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-waymo-nashville",
+   "title": "Your Waymo ride, now arriving in Nashville",
+   "publisher": "Waymo",
+   "url": "https://waymo.com/blog/2026/04/your-waymo-ride-now-arriving-in-nashville/",
+   "published": "2026-04-07",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-zoox-cnbc",
+   "title": "Amazon's Zoox to begin charging for rides in Las Vegas after clearing NHTSA hurdle",
+   "publisher": "CNBC",
+   "url": "https://www.cnbc.com/2026/07/30/amazon-zoox-robotaxi-rides-las-vegas.html",
+   "published": "2026-07-30",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-apollo-dubai-cnevpost",
+   "title": "Baidu Apollo Go, WeRide start driverless commercial operations in Dubai",
+   "publisher": "CnEVPost",
+   "url": "https://cnevpost.com/2026/03/31/baidu-apollo-go-starts-driverless-commercial-operations-dubai/",
+   "published": "2026-03-31",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-apollo-abudhabi-gasgoo",
+   "title": "Apollo Go Launches Fully Driverless Commercial Operations in Abu Dhabi",
+   "publisher": "Gasgoo",
+   "url": "https://autonews.gasgoo.com/articles/icv/apollo-go-launches-fully-driverless-commercial-operations-in-abu-dhabi-2013263041888358400",
+   "published": "2026-01",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-baidu-beijing-2023",
+   "title": "Baidu Wins China Capital City's First-Ever Permit to Provide Fully Driverless Ride-hailing Service",
+   "publisher": "Baidu (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/baidu-wins-china-capital-citys-first-ever-permit-to-provide-fully-driverless-ride-hailing-service-301774850.html",
+   "published": "2023-03-17",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-baidu-fares-2022",
+   "title": "Baidu to operate fully driverless commercial robotaxi in Wuhan and Chongqing",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2022/08/07/baidu-to-operate-fully-driverless-commercial-robotaxi-in-wuhan-and-chongqing",
+   "published": "2022-08-07",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-wuhan-outage-carexpert",
+   "title": "China suspends robotaxi permits after mass outage",
+   "publisher": "CarExpert",
+   "url": "https://www.carexpert.com.au/car-news/china-suspends-robotaxi-permits-after-mass-outage",
+   "published": "2026-05-01",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-china-restart-electrive",
+   "title": "China restarts robotaxi licence approvals",
+   "publisher": "electrive",
+   "url": "https://electrive.com/2026/07/23/china-restarts-robotaxi-licence-approvals",
+   "published": "2026-07-23",
+   "type": "secondary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-aurora-q3-2026",
+   "title": "Aurora Third Quarter 2026 Shareholder Letter",
+   "publisher": "Aurora Innovation",
+   "url": "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-26-000092/aurora26q3shareholderlet.htm",
+   "published": "2026-10-28",
+   "type": "primary",
+   "accessed": "2026-12-01"
+  },
+  {
+   "id": "src-kodiak-dtl-tc",
+   "title": "Kodiak lands first commercial deal to supply driverless trucks for public highways",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2026/10/28/kodiak-lands-first-commercial-deal-to-supply-driverless-trucks-for-public-highways/",
+   "published": "2026-10-28",
+   "type": "secondary",
+   "accessed": "2026-12-01"
   }
  ],
  "changelog": [
@@ -2835,6 +4773,21 @@ section,header.hero,footer{min-width:0;max-width:100%}
     "pred-computing-2027-dram pending → slipping",
     "pred-computing-2028-pc pending → slipping",
     "pred-energy-2028-grid pending → slipping"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "summary": "Run 2. Researched all 10 domains since 2026-11-14 (10–21 searches each, 147 total), with priority on last run's thin areas: optical interconnects, AI chip design, gene editing, Alzheimer's and imaging now each have dedicated coverage. Added 41 milestones, 5 metrics (largest AI data center, U.S. interconnection queue, physician AI-scribe use, paid driverless cities worldwide, states restricting AI therapy), 4 roadblocks (U.S. clean-energy cost inflation, AI imaging payment, gene-editing cost, China robotaxi permit pause) and 4 predictions: the 3 alternative-architecture predictions queued in the spec (now removed from the spec) and a 2027 paid driverless robotaxi in Europe. Status changes: software year-long project → on-track (Bun's Zig-to-Rust port in 11 days; METR MirrorCode 77%); optical interconnects → on-track (NVIDIA CPO switches in production; Lambda 10k-GPU cluster), though CPO is ~0.5% of AI optics; gene-editing cures → on-track (lonvo-z PDUFA Mar 10 2027; risto-cel pivotal success), low confidence as costs aren't falling; AI therapy clearance → slipping (no cleared or filed generative-AI therapy device, no FDA guidance, 8 states restricting). Confidence: METR month horizon, GitHub majority-AI code and mRNA vaccines raised to high; AI scribes in most visits and AI imaging second reads lowered to low. DRAM, PC and grid predictions stay slipping at low confidence with refreshed evidence. Corrections: Galleri FDA panel milestone re-dated to 2026-09-23 (GRAIL release); METR 16h point re-noted as TH1.1's reliability ceiling (not a measurement); Waymo city count is 15 (Nashville was missed); the Jan 2026 UK-minister UBI remark is now sourced. DRAM price forecasts are described but not plotted. Domains without a status change (ai, robotics, cars, energy, society) still got new milestones and refreshed reads. Not verified: Figure's 1,000th Figure 03, 1X NEO paid deliveries, FDA acceptance of COMP360 and Usona's psilocybin filing, Anthropic's reported 1.7 GW gas deal, zasocitinib's exact PDUFA date, BNEF's 2026 battery survey (not yet out), BLS Q3 productivity revision (due Dec 8).",
+   "status_changes": [
+    "pred-ai-2028-month confidence medium → high (status on-track unchanged)",
+    "pred-software-2028-github confidence medium → high (status on-track unchanged)",
+    "pred-software-2030-yearproject pending → on-track",
+    "pred-computing-2029-optical pending → on-track",
+    "pred-hc-2028-imaging confidence medium → low (status pending unchanged)",
+    "pred-hc-2027-scribes confidence medium → low (status pending unchanged)",
+    "pred-medicine-2030-mrna confidence medium → high (status on-track unchanged)",
+    "pred-medicine-2031-geneediting pending → on-track",
+    "pred-mh-2027-aitherapy pending → slipping"
    ]
   }
  ]
