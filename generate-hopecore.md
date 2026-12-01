@@ -53,8 +53,8 @@ Track all of these. Each domain has a stable `id`, used in the ledger.
 | id | Domain | What to watch |
 |---|---|---|
 | `ai` | AI capabilities & self-improvement | METR time horizons, AI R&D speedup reports, lab reports, major model releases, benchmark saturation, alternative architectures and training objectives (Next-Concept Modeling and other concept-level prediction, Kolmogorov–Arnold Networks, state-space models, liquid networks) |
-| `computing` | Computing & hardware | Data center power (GW), chip and memory supply, DRAM/HBM prices, consumer PC/GPU prices, new chip architectures, optical interconnects, quantum |
-| `software` | Software & open source | Share of code written by AI, autonomous agent projects, formally verified software, AI maintenance of open source |
+| `computing` | Computing & hardware | Data center power (GW), chip and memory supply, DRAM/HBM prices, consumer PC/GPU prices, new chip architectures, optical interconnects, quantum, local AI hardware (memory size and bandwidth of consumer GPUs, workstation cards and unified-memory machines like AMD Strix Halo and Apple silicon; price per GB/s; SRAM inference chips such as Cerebras and Groq) |
+| `software` | Software & open source | Share of code written by AI, autonomous agent projects, formally verified software, AI maintenance of open source, local AI software (open-weight coding models and their active parameter counts, single-stream tok/s on consumer hardware, speculative decoding and multi-token prediction, low-bit quantization, diffusion and other parallel-decoding language models, runtimes like llama.cpp, Ollama and vLLM) |
 | `robotics` | Robotics | Humanoid deployments (verified unit counts), robot prices, home robots, factory automation, agriculture, surgical robots |
 | `cars` | Cars & transport | Robotaxi cities, fleet sizes, paid driverless miles, safety data, regulatory approvals, EV and battery cost, autonomous trucking |
 | `medicine` | Medicine & drug discovery | AI-discovered drugs by trial phase, approvals, gene therapy, cancer vaccines, aging-biology drugs, Alzheimer's |
@@ -190,6 +190,14 @@ Each prediction has exactly one status:
 **Confidence** (`high`, `medium`, `low`) is your current judgment of whether it will happen by the target year. Update it every run, with a one-line reason in `history` whenever it changes.
 
 **Adding predictions:** you may add new predictions sparked by the news (`origin: "agent"`). Each must be specific and checkable, with a domain, target year, and `kind`. Never edit the wording of an existing prediction. Add a revised one instead.
+
+**Queued for the next run (local AI):** add these to the ledger (`origin: "agent"`, the domain shown, `status: "pending"` unless evidence already supports another status), then delete this list from the spec.
+- 2027 (`computing`, `deployment`): A GPU or unified-memory computer sold to consumers for under $3,000 (2026 dollars) has at least 128 GB of GPU-usable memory and at least 500 GB/s of memory bandwidth
+- 2028 (`software`, `capability`): An open-weight coding model within 5 points of the best model on SWE-bench Verified (or its successor) runs at 100+ tok/s for a single user on hardware under $5,000 (2026 dollars), measured independently
+- 2028 (`software`, `capability`): An open-weight diffusion or other parallel-decoding coding model runs in llama.cpp, Ollama or vLLM, and third-party benchmarks show at least 3x the tok/s of a comparable next-token model on the same hardware
+- 2029 (`software`, `capability`): An open-weight coding model runs at 1,000+ tok/s for a single user on hardware under $5,000 (2026 dollars), measured independently
+
+For local AI speeds, vendor and model-card tok/s figures are announcements. Count only independent benchmarks that state the hardware, quantization, batch size (single user means batch size 1) and whether speculative decoding was on. Batched totals don't count as single-user speed.
 
 Research on alternative architectures is mostly preprints. Treat arXiv results as `secondary` evidence, and never confirm on benchmark claims from the authors alone.
 
