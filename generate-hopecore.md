@@ -58,10 +58,10 @@ Track all of these. Each domain has a stable `id`, used in the ledger.
 | `robotics` | Robotics | Humanoid deployments (verified unit counts), robot prices, home robots, factory automation, agriculture, surgical robots |
 | `cars` | Cars & transport | Robotaxi cities, fleet sizes, paid driverless miles, safety data, regulatory approvals, EV and battery cost, autonomous trucking |
 | `medicine` | Medicine & drug discovery | AI-discovered drugs by trial phase, approvals, gene therapy, cancer vaccines, aging-biology drugs, Alzheimer's |
-| `mental-health` | Mental health | Psychedelic medicine approvals, AI therapy trials and clearances, precision psychiatry, brain stimulation, access and wait times |
+| `mental-health` | Mental health | Psychedelic medicine as an emerging field (psilocybin, MDMA, LSD, ibogaine and its analogs, for depression, PTSD, traumatic brain injury and addiction, including veterans and people with opioid use disorder; trial phases, approvals, rescheduling, state programs, safety), mental health treatment access (share of people with a mental illness who get treatment, wait times), substance use treatment (share of people who need it who get it, medications for opioid use disorder, overdose deaths), AI therapy trials and clearances, precision psychiatry, brain stimulation |
 | `healthcare` | Healthcare delivery | AI scribes, AI scan reading, early cancer detection blood tests, wait times, costs, telehealth, home diagnostics |
 | `energy` | Energy | Fusion milestones, solar+storage cost, data center power deals, grid connection backlogs |
-| `society` | Economy & society | AI-linked job changes (measured, not predicted), income support pilots and policies, productivity statistics, cost of goods |
+| `society` | Economy & society | AI-linked job changes (measured, not predicted), income support pilots and policies, productivity statistics, cost of goods, homelessness (total and unsheltered counts, housing placements, measured results of housing and prevention programs) |
 
 You may add a domain if the news clearly demands one. Record why in the changelog.
 
@@ -191,13 +191,9 @@ Each prediction has exactly one status:
 
 **Adding predictions:** you may add new predictions sparked by the news (`origin: "agent"`). Each must be specific and checkable, with a domain, target year, and `kind`. Never edit the wording of an existing prediction. Add a revised one instead.
 
-**Queued for the next run (local AI):** add these to the ledger (`origin: "agent"`, the domain shown, `status: "pending"` unless evidence already supports another status), then delete this list from the spec.
-- 2027 (`computing`, `deployment`): A GPU or unified-memory computer sold to consumers for under $3,000 (2026 dollars) has at least 128 GB of GPU-usable memory and at least 500 GB/s of memory bandwidth
-- 2028 (`software`, `capability`): An open-weight coding model within 5 points of the best model on SWE-bench Verified (or its successor) runs at 100+ tok/s for a single user on hardware under $5,000 (2026 dollars), measured independently
-- 2028 (`software`, `capability`): An open-weight diffusion or other parallel-decoding coding model runs in llama.cpp, Ollama or vLLM, and third-party benchmarks show at least 3x the tok/s of a comparable next-token model on the same hardware
-- 2029 (`software`, `capability`): An open-weight coding model runs at 1,000+ tok/s for a single user on hardware under $5,000 (2026 dollars), measured independently
-
 For local AI speeds, vendor and model-card tok/s figures are announcements. Count only independent benchmarks that state the hardware, quantization, batch size (single user means batch size 1) and whether speculative decoding was on. Batched totals don't count as single-user speed.
+
+For homelessness and treatment access, report the numbers whether or not AI played a part, and never credit AI for a change without a source that measured it. Note survey or counting changes that break a series, and don't chart across a break. For psychedelics, label the evidence (open-label, observational or randomized; number of participants; who was studied), and don't generalize from a small veteran study to everyone with PTSD or addiction. State funding, "breakthrough therapy" designations and clinics operating abroad are signals, not confirmations.
 
 Research on alternative architectures is mostly preprints. Treat arXiv results as `secondary` evidence, and never confirm on benchmark claims from the authors alone.
 
