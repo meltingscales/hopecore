@@ -8,6 +8,9 @@ boredom and i like positive news
 
 open your favorite agent and say "read generate-hopecore.md and update relevant files"
 
+## limits
+
+ai harness forces it to only run 1x per month
 
 ## i want to see it
 
