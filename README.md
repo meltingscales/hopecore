@@ -14,8 +14,6 @@ ai harness forces it to only run 1x per month
 
 ## i want to see it
 
-ok :)
-
 live: [meltingscales.github.io/hopecore/hopecore.html](https://meltingscales.github.io/hopecore/hopecore.html)
 
 source: [./hopecore.html](./hopecore.html)
